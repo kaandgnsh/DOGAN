@@ -1,0 +1,151 @@
+{
+ "K": 3,
+ "N": 3,
+ "items": 40,
+ "cells": {
+  "infer_p16_fast|O2": {
+   "n": 40,
+   "success": 40,
+   "ci95": [
+    0.912,
+    1.0
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p16_fast|O3": {
+   "n": 40,
+   "success": 36,
+   "ci95": [
+    0.763,
+    0.972
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p16_fast|O4": {
+   "n": 40,
+   "success": 25,
+   "ci95": [
+    0.458,
+    0.773
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p16_fast|O5": {
+   "n": 40,
+   "success": 10,
+   "ci95": [
+    0.127,
+    0.412
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4_fast|O2": {
+   "n": 40,
+   "success": 24,
+   "ci95": [
+    0.433,
+    0.751
+   ],
+   "mean_quality": 0.972
+  },
+  "infer_p4_fast|O3": {
+   "n": 40,
+   "success": 15,
+   "ci95": [
+    0.227,
+    0.542
+   ],
+   "mean_quality": 0.97
+  },
+  "infer_p4_fast|O4": {
+   "n": 40,
+   "success": 10,
+   "ci95": [
+    0.127,
+    0.412
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4_fast|O5": {
+   "n": 40,
+   "success": 2,
+   "ci95": [
+    0.006,
+    0.169
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8_fast|O2": {
+   "n": 40,
+   "success": 39,
+   "ci95": [
+    0.868,
+    0.999
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8_fast|O3": {
+   "n": 40,
+   "success": 36,
+   "ci95": [
+    0.763,
+    0.972
+   ],
+   "mean_quality": 0.993
+  },
+  "infer_p8_fast|O4": {
+   "n": 40,
+   "success": 25,
+   "ci95": [
+    0.458,
+    0.773
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8_fast|O5": {
+   "n": 40,
+   "success": 10,
+   "ci95": [
+    0.127,
+    0.412
+   ],
+   "mean_quality": 1.0
+  },
+  "random_program|O2": {
+   "n": 40,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.088
+   ],
+   "mean_quality": null
+  },
+  "random_program|O3": {
+   "n": 40,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.088
+   ],
+   "mean_quality": null
+  },
+  "random_program|O4": {
+   "n": 40,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.088
+   ],
+   "mean_quality": null
+  },
+  "random_program|O5": {
+   "n": 40,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.088
+   ],
+   "mean_quality": null
+  }
+ }
+}

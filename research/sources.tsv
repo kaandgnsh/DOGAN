@@ -1,0 +1,119 @@
+# key	kind	id	expected_title_fragment	area	[url kind: authors;year;doi | doi kind: title=<correction of a registry typo>]
+legg2007universal	arxiv	0712.3329	Universal Intelligence	universal-intelligence
+legg2007tests	arxiv	0712.3825	Tests of Machine Intelligence	universal-intelligence
+hernandez2010anytime	doi	10.1016/j.artint.2010.09.006	anytime intelligence test	universal-intelligence
+hernandez2000beyond	doi	10.1023/A:1008367325700	Beyond the Turing Test	universal-intelligence
+hernandez2017abilities	doi	10.1007/s10462-016-9505-7	task-oriented to ability-oriented	measurement-theory
+hernandez2017measure	doi	10.1017/9781316594179	Measure of All Minds	measurement-theory
+hernandez2020twenty	doi	10.1007/s11023-020-09549-0	Twenty Years Beyond the Turing Test	measurement-theory
+hibbard2009bias	doi	10.2478/v10229-011-0004-6	No Free Lunch	no-free-lunch
+leike2015bad	arxiv	1510.04931	Bad Universal Priors	universal-intelligence
+hutter2005uai	doi	10.1007/b138233	Universal Artificial	universal-intelligence	title=Universal Artificial Intelligence
+solomonoff1964formal	doi	10.1016/S0019-9958(64)90223-2	formal theory of inductive inference	algorithmic-information
+rissanen1978mdl	doi	10.1016/0005-1098(78)90005-5	shortest data description	mdl
+livitanyi2019	doi	10.1007/978-3-030-11298-1	Kolmogorov Complexity	kolmogorov
+wolpert1997nfl	doi	10.1109/4235.585893	No free lunch	no-free-lunch
+chollet2019measure	arxiv	1911.01547	On the Measure of Intelligence	generalization
+morris2023levels	arxiv	2311.02462	Levels of AGI	agi-taxonomy
+arc2024report	arxiv	2412.04604	ARC Prize 2024	arc
+arc2025agi2	arxiv	2505.11831	ARC-AGI-2	arc
+arc2026agi3	arxiv	2603.24621	ARC-AGI-3	arc
+kwa2025metr	arxiv	2503.14499	Measuring AI Ability to Complete Long	agent-evaluation
+white2024livebench	arxiv	2406.19314	LiveBench	contamination
+jain2024livecodebench	arxiv	2403.07974	LiveCodeBench	contamination
+zhou2025adele	arxiv	2503.06378	General Scales Unlock AI Evaluation	measurement-theory
+bean2025constructs	arxiv	2511.04703	Construct Validity	construct-validity
+burnell2023structure	arxiv	2306.10062	structure of language model capabilities	psychometrics
+ruan2024observational	arxiv	2405.10938	Observational Scaling Laws	psychometrics
+burnell2023rethink	doi	10.1126/science.adf6369	Rethink reporting of evaluation results	statistics
+cronbach1955construct	doi	10.1037/h0040957	Construct validity in psychological tests	construct-validity
+messick1995validity	doi	10.1037/0003-066X.50.9.741	Validity of psychological assessment	construct-validity
+raji2021everything	arxiv	2111.15366	Everything in the Whole Wide World Benchmark	construct-validity
+martinez2019irt	doi	10.1016/j.artint.2018.09.004	Item response theory in AI	irt
+polo2024tiny	arxiv	2402.14992	tinyBenchmarks	irt
+zhuang2023cat	arxiv	2306.10512	Learn from How We Test Humans	adaptive-testing
+kolen2014equating	doi	10.1007/978-1-4939-0317-7	Test Equating	equating
+howard2021cs	arxiv	1810.08240	confidence sequences	anytime-valid
+waudby2020betting	arxiv	2010.09686	by betting	anytime-valid
+miller2024errorbars	arxiv	2411.00640	Adding Error Bars to Evals	statistics
+bowyer2025clt	arxiv	2503.01747	CLT	statistics
+cobbe2019procgen	arxiv	1912.01588	Procedural Generation to Benchmark	pcg
+kirk2021zsg	arxiv	2111.09794	Zero-shot Generalisation	ood-generalization
+togelius2011pcg	doi	10.1109/TCIAIG.2011.2148116	Search-Based Procedural Content Generation	pcg
+summerville2017pcgml	arxiv	1702.00539	Procedural Content Generation via Machine Learning	pcg
+stojanovski2025rg	arxiv	2505.24760	Reasoning Gym	pcg
+zhu2023dyval	arxiv	2309.17167	DyVal	dynamic-evaluation
+fan2023nphard	arxiv	2312.14890	NPHardEval	computational-complexity
+dziri2023faith	arxiv	2305.18654	Faith and Fate	computational-complexity
+shojaee2025illusion	arxiv	2506.06941	Illusion of Thinking	computational-complexity
+velickovic2022clrs	arxiv	2205.15659	CLRS	algorithmic-reasoning
+kiela2021dynabench	arxiv	2104.14337	Dynabench	dynamic-evaluation
+ott2022saturation	doi	10.1038/s41467-022-34591-0	benchmark creation and saturation	saturation
+team2021xland	arxiv	2107.12808	Open-Ended Learning Leads to Generally Capable Agents	open-ended
+wang2019poet	arxiv	1901.01753	Paired Open-Ended Trailblazer	open-ended
+hughes2024openended	arxiv	2406.04268	Open-Endedness is Essential	open-ended
+genesereth2005ggp	url	https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/1813	General Game Playing	game-evaluation	Michael Genesereth and Nathaniel Love and Barney Pell;2005;10.1609/aimag.v26i2.1813
+piette2019ludii	arxiv	1905.05013	Ludii	game-evaluation
+perez2018gvgai	arxiv	1802.10363	General Video Game AI	game-evaluation
+paglieri2024balrog	arxiv	2411.13543	BALROG	agent-evaluation
+warrier2025worldtest	arxiv	2510.19788	world	world-model-learning
+finn2017maml	arxiv	1703.03400	Model-Agnostic Meta-Learning	meta-learning
+kirkpatrick2017ewc	arxiv	1612.00796	catastrophic forgetting	continual-learning
+lake2017scan	arxiv	1711.00350	Generalization without systematicity	compositional-generalization
+lake2016building	arxiv	1604.00289	Building Machines That Learn and Think Like People	generalization
+zhang2016rethinking	arxiv	1611.03530	rethinking generalization	generalization-theory
+brown2020gpt3	arxiv	2005.14165	Few-Shot Learners	in-context-learning
+pearl2009causality	doi	10.1017/CBO9780511803161	Causality	causal-inference
+jin2023cladder	arxiv	2312.04350	CLadder	causal-inference
+jin2023corr2cause	arxiv	2306.05836	Correlation	causal-inference
+causalab2026	arxiv	2605.26029	CausaLab	causal-inference
+rainforth2023boed	arxiv	2302.14545	Bayesian Experimental Design	active-learning
+sainz2023trouble	arxiv	2310.18018	NLP Evaluation in trouble	contamination
+oren2023proving	arxiv	2310.17623	Proving Test Set Contamination	contamination
+zhang2024gsm1k	arxiv	2405.00332	Grade School Arithmetic	contamination
+golchin2023timetravel	arxiv	2308.08493	Time Travel in LLMs	contamination
+amodei2016concrete	arxiv	1606.06565	Concrete Problems in AI Safety	reward-hacking
+skalse2022rewardhacking	arxiv	2209.13085	Reward Hacking	reward-hacking
+manheim2018goodhart	arxiv	1803.04585	Goodhart	goodhart
+kapoor2024agents	arxiv	2407.01502	AI Agents That Matter	agent-evaluation
+liu2023agentbench	arxiv	2308.03688	AgentBench	agent-evaluation
+jimenez2023swebench	arxiv	2310.06770	SWE-bench	agent-evaluation
+liang2022helm	arxiv	2211.09110	Holistic Evaluation of Language Models	evaluation-frameworks
+srivastava2022bigbench	arxiv	2206.04615	Beyond the Imitation Game	evaluation-frameworks
+chiang2024arena	arxiv	2403.04132	Chatbot Arena	evaluation-frameworks
+glazer2024frontiermath	arxiv	2411.04872	FrontierMath	scientific-discovery
+phan2025hle	arxiv	2501.14249	Humanity's Last Exam	saturation
+lu2024aiscientist	arxiv	2408.06292	The AI Scientist	scientific-discovery
+romera2024funsearch	doi	10.1038/s41586-023-06924-6	program search with large language models	scientific-discovery
+novikov2025alphaevolve	arxiv	2506.13131	AlphaEvolve	scientific-discovery
+trinh2024alphageometry	doi	10.1038/s41586-023-06747-5	without human demonstrations	scientific-discovery
+silver2018alphazero	doi	10.1126/science.aar6404	chess, shogi, and Go	self-play
+moura2021lean4	doi	10.1007/978-3-030-79876-5_37	Lean 4	formal-verification
+zheng2021minif2f	arxiv	2109.00110	MiniF2F	formal-verification
+tsoukalas2024putnambench	arxiv	2407.11214	PutnamBench	formal-verification
+esolang2026	arxiv	2603.09678	EsoLang-Bench	program-synthesis
+guo2017calibration	arxiv	1706.04599	Calibration of Modern Neural Networks	metacognition
+kadavath2022know	arxiv	2207.05221	Know What They Know	metacognition
+shen2021ood	arxiv	2108.13624	Out-Of-Distribution Generalization	ood-generalization
+burden2023triangulation	arxiv	2309.11975	Bayesian Triangulation	measurement-theory
+pylang2026	arxiv	2605.15607	Unseen Language	program-synthesis
+metr2026sensitivity	url	https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/	Time Horizon	agent-evaluation	METR;2026;
+acedbench2026	arxiv	2610.14381	ACED-Bench	causal-inference
+cdbench2026	arxiv	2611.09934	Causal Discovery Bench	causal-inference
+embretson1998cds	doi	10.1037/1082-989X.3.3.380	cognitive design system approach	explanatory-irt
+embretson1999generating	doi	10.1007/BF02294564	Generating Items During Testing	explanatory-irt
+fischer1973lltm	doi	10.1016/0001-6918(73)90003-6	linear logistic test model	explanatory-irt
+fischer1995lltm	doi	10.1007/978-1-4612-4230-7_8	Linear Logistic Test Model	explanatory-irt
+deboeck2004explanatory	doi	10.1007/978-1-4757-3990-9	Explanatory Item Response Models	explanatory-irt
+gierl2012aig	doi	10.4324/9780203803912	Automatic Item Generation	explanatory-irt
+hales2017kepler	doi	10.1017/fmp.2017.1	formal proof of the Kepler conjecture	why-human-independent
+gonthier2008fourcolour	doi	10.1007/978-3-540-87827-8_28	Four Colour Theorem	why-human-independent
+heule2016pythagorean	arxiv	1605.00723	Pythagorean	why-human-independent
+heule2017schur	arxiv	1711.08076	Schur Number Five	why-human-independent
+brakensiek2020keller	arxiv	1910.03740	Keller	why-human-independent
+silver2016alphago	doi	10.1038/nature16961	game of Go with deep neural networks	why-human-independent
+silver2017alphagozero	doi	10.1038/nature24270	without human knowledge	why-human-independent
+jumper2021alphafold	doi	10.1038/s41586-021-03819-2	protein structure prediction with AlphaFold	why-human-independent
+fawzi2022alphatensor	doi	10.1038/s41586-022-05172-4	matrix multiplication algorithms	why-human-independent
+mankowitz2023alphadev	doi	10.1038/s41586-023-06004-9	sorting algorithms	why-human-independent
+wang2023adversarialgo	arxiv	2211.00241	Adversarial Policies Beat	why-human-independent

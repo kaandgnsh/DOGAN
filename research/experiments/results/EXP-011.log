@@ -1,0 +1,5 @@
+{"family": "xfer", "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off", "params": {"S": 3, "A": 2, "Dd": 1}, "budget": 8, "items": 10, "success": 1}
+{"family": "isa", "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off", "params": {"K": 3, "N": 3, "O": 2}, "budget": 12, "items": 10, "success": 0}
+{"family": "xfer", "model": "ollama:gemma4-e4b-sansursuz:latest@think=off", "params": {"S": 3, "A": 2, "Dd": 1}, "budget": 8, "items": 10, "success": 1}
+{"family": "isa", "model": "ollama:gemma4-e4b-sansursuz:latest@think=off", "params": {"K": 3, "N": 3, "O": 2}, "budget": 12, "items": 10, "success": 0}
+{"family": "isa", "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off", "params": {"K": 3, "N": 3, "O": 2}, "budget": 12, "items": 10, "success": 0}

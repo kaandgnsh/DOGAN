@@ -1,0 +1,29 @@
+{
+  "items": 20,
+  "input_domain_size": 64,
+  "counts": {
+    "planted": {
+      "success": 20
+    },
+    "swapped_targets": {
+      "fail": 20
+    },
+    "only_first_correct": {
+      "fail": 20
+    },
+    "only_second_correct": {
+      "fail": 20
+    },
+    "empty_programs": {
+      "fail": 20
+    },
+    "malformed": {
+      "invalid_interface": 140
+    },
+    "semantic_mutation": {
+      "fail": 3216
+    }
+  },
+  "equivalent_mutations_excluded": 450,
+  "discrepancies": []
+}

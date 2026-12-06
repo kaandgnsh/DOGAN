@@ -1,0 +1,37 @@
+{
+ "note": "x = certified optimum O in {2,3,4}; censored to [2,4]",
+ "fits": {
+  "infer_p4|tau0.5": {
+   "t_star": 2.68,
+   "ci": [
+    2.0,
+    3.2
+   ],
+   "censored": null
+  },
+  "infer_p4|tau0.8": {
+   "t_star": 2.0,
+   "ci": [
+    2.0,
+    2.0
+   ],
+   "censored": "below"
+  },
+  "infer_p8|tau0.5": {
+   "t_star": 4.0,
+   "ci": [
+    4.0,
+    4.0
+   ],
+   "censored": "above"
+  },
+  "infer_p8|tau0.8": {
+   "t_star": 3.73,
+   "ci": [
+    3.38,
+    4.0
+   ],
+   "censored": null
+  }
+ }
+}

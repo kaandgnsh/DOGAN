@@ -1,0 +1,53 @@
+{
+ "note": "isa v4, x = certified optimum O in 2..5; profile CI; censored",
+ "fits": {
+  "infer_p4_fast|tau0.5": {
+   "t_star": 2.49,
+   "ci": [
+    2.0,
+    2.89
+   ],
+   "censored": null
+  },
+  "infer_p4_fast|tau0.8": {
+   "t_star": 2.0,
+   "ci": [
+    2.0,
+    2.0
+   ],
+   "censored": "below"
+  },
+  "infer_p8_fast|tau0.5": {
+   "t_star": 4.32,
+   "ci": [
+    4.06,
+    4.62
+   ],
+   "censored": null
+  },
+  "infer_p8_fast|tau0.8": {
+   "t_star": 3.47,
+   "ci": [
+    3.09,
+    3.76
+   ],
+   "censored": null
+  },
+  "infer_p16_fast|tau0.5": {
+   "t_star": 4.33,
+   "ci": [
+    4.09,
+    4.61
+   ],
+   "censored": null
+  },
+  "infer_p16_fast|tau0.8": {
+   "t_star": 3.55,
+   "ci": [
+    3.2,
+    3.83
+   ],
+   "censored": null
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "EXP-030|K=2,N=3,O=2|B24": {
+    "n": 60,
+    "mismatched_semantics": 1,
+    "success\u2192success": 58,
+    "invalid_interface\u2192success": 1,
+    "fail\u2192fail": 1
+  },
+  "EXP-030|K=3,N=3,O=2|B24": {
+    "n": 60,
+    "mismatched_semantics": 2,
+    "success\u2192success": 57,
+    "invalid_interface\u2192success": 1,
+    "fail\u2192fail": 1,
+    "fail\u2192success": 1
+  },
+  "EXP-030|K=4,N=3,O=2|B24": {
+    "n": 60,
+    "mismatched_semantics": 0,
+    "success\u2192success": 59,
+    "fail\u2192fail": 1
+  },
+  "EXP-030|K=3,N=2,O=2|B24": {
+    "n": 60,
+    "mismatched_semantics": 0,
+    "success\u2192success": 60
+  },
+  "EXP-030|K=3,N=4,O=2|B24": {
+    "n": 60,
+    "mismatched_semantics": 15,
+    "success\u2192success": 50,
+    "fail\u2192fail": 1,
+    "invalid_interface\u2192success": 7,
+    "fail\u2192success": 2
+  },
+  "EXP-031|K=2,N=3,O=2|B12": {
+    "n": 60,
+    "mismatched_semantics": 45,
+    "invalid_interface\u2192success": 31,
+    "success\u2192success": 26,
+    "fail\u2192success": 2,
+    "invalid_interface\u2192fail": 1
+  },
+  "EXP-031|K=3,N=3,O=2|B12": {
+    "n": 60,
+    "mismatched_semantics": 45,
+    "invalid_interface\u2192success": 34,
+    "success\u2192success": 24,
+    "fail\u2192success": 2
+  },
+  "EXP-031|K=4,N=3,O=2|B12": {
+    "n": 60,
+    "mismatched_semantics": 44,
+    "invalid_interface\u2192success": 25,
+    "success\u2192success": 27,
+    "fail\u2192success": 7,
+    "invalid_interface\u2192fail": 1
+  }
+}

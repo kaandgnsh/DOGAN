@@ -1,0 +1,101 @@
+{
+ "note": "x = R in 1..5 (A=4, V=3, D=1); profile CI; censored to [1,5]",
+ "fits": {
+  "mitm_L2|B4|tau0.5": {
+   "t_star": 1.71,
+   "ci": [
+    1.38,
+    1.98
+   ],
+   "censored": null
+  },
+  "mitm_L2|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.16
+   ],
+   "censored": "below"
+  },
+  "mitm_L2|B8|tau0.5": {
+   "t_star": 2.56,
+   "ci": [
+    2.4,
+    2.72
+   ],
+   "censored": null
+  },
+  "mitm_L2|B8|tau0.8": {
+   "t_star": 2.26,
+   "ci": [
+    2.05,
+    2.45
+   ],
+   "censored": null
+  },
+  "mitm_L4|B4|tau0.5": {
+   "t_star": 1.8,
+   "ci": [
+    1.39,
+    2.14
+   ],
+   "censored": null
+  },
+  "mitm_L4|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.06
+   ],
+   "censored": "below"
+  },
+  "mitm_L4|B8|tau0.5": {
+   "t_star": 4.13,
+   "ci": [
+    3.88,
+    4.42
+   ],
+   "censored": null
+  },
+  "mitm_L4|B8|tau0.8": {
+   "t_star": 3.27,
+   "ci": [
+    2.91,
+    3.56
+   ],
+   "censored": null
+  },
+  "mitm_L6|B4|tau0.5": {
+   "t_star": 1.79,
+   "ci": [
+    1.4,
+    2.12
+   ],
+   "censored": null
+  },
+  "mitm_L6|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.08
+   ],
+   "censored": "below"
+  },
+  "mitm_L6|B8|tau0.5": {
+   "t_star": 4.89,
+   "ci": [
+    4.46,
+    5.0
+   ],
+   "censored": null
+  },
+  "mitm_L6|B8|tau0.8": {
+   "t_star": 3.5,
+   "ci": [
+    3.02,
+    3.9
+   ],
+   "censored": null
+  }
+ }
+}

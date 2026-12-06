@@ -1,0 +1,54 @@
+{
+ "B2_fresh_structures": {
+  "target": "marginal t*_0.8 under structure random effect",
+  "target_value": 5.325,
+  "sigma_struct": 0.8,
+  "by_design": {
+   "n20_structs20": {
+    "coverage_iid": 0.925,
+    "coverage_cluster": 0.92,
+    "width_iid": 1.152,
+    "width_cluster": 1.129
+   },
+   "n50_structs50": {
+    "coverage_iid": 0.915,
+    "coverage_cluster": 0.91,
+    "width_iid": 0.736,
+    "width_cluster": 0.733
+   },
+   "n100_structs100": {
+    "coverage_iid": 0.935,
+    "coverage_cluster": 0.935,
+    "width_iid": 0.519,
+    "width_cluster": 0.518
+   },
+   "n100_structs25": {
+    "coverage_iid": 0.91,
+    "coverage_cluster": 0.915,
+    "width_iid": 0.524,
+    "width_cluster": 0.569
+   }
+  }
+ },
+ "C2_decoupled_400": {
+  "reliability_agent": 0.985,
+  "structural_agent": 1.0,
+  "n_items": 400,
+  "coupling": 0.0,
+  "split": "50/50 train/test"
+ },
+ "C2_coupled_800": {
+  "reliability_agent": 0.945,
+  "structural_agent": 1.0,
+  "n_items": 800,
+  "coupling": 2.5,
+  "split": "50/50 train/test"
+ },
+ "C2_decoupled_800": {
+  "reliability_agent": 0.99,
+  "structural_agent": 1.0,
+  "n_items": 800,
+  "coupling": 0.0,
+  "split": "50/50 train/test"
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "hrd|D|B4": {
+    "fixed": {
+      "A": 4,
+      "V": 3,
+      "R": 3
+    },
+    "cells": [
+      {
+        "level": 1,
+        "n": 600,
+        "wins": 113,
+        "invalid": 0
+      },
+      {
+        "level": 2,
+        "n": 600,
+        "wins": 143,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 600,
+        "wins": 117,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "difference": 0.05,
+        "fisher_p_two_sided": 0.040867224889696366,
+        "holm_p": 0.16346889955878546
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.043333333333333335,
+        "fisher_p_two_sided": 0.07968620493980183,
+        "holm_p": 0.2390586148194055
+      }
+    ]
+  },
+  "hrd|D|B8": {
+    "fixed": {
+      "A": 4,
+      "V": 3,
+      "R": 3
+    },
+    "cells": [
+      {
+        "level": 1,
+        "n": 600,
+        "wins": 487,
+        "invalid": 0
+      },
+      {
+        "level": 2,
+        "n": 600,
+        "wins": 491,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 600,
+        "wins": 489,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "difference": 0.006666666666666667,
+        "fisher_p_two_sided": 0.8235530727485474,
+        "holm_p": 1.0
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.0033333333333333335,
+        "fisher_p_two_sided": 0.9405444391632891,
+        "holm_p": 1.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "R2D1": {
+    "conditions": {
+      "seed": {
+        "wins": 55,
+        "n": 60,
+        "signatures": 11
+      },
+      "skin": {
+        "wins": 58,
+        "n": 60,
+        "signatures": 11
+      },
+      "structure": {
+        "wins": 50,
+        "n": 60,
+        "signatures": 9
+      }
+    },
+    "gaps": {
+      "seed-skin": {
+        "rate_difference": -0.05,
+        "ci95_paired": [
+          -0.13374999999999998,
+          0.03333333333333333
+        ]
+      },
+      "seed-structure": {
+        "rate_difference": 0.08333333333333333,
+        "ci95_paired": [
+          -0.016666666666666666,
+          0.18333333333333332
+        ]
+      },
+      "skin-structure": {
+        "rate_difference": 0.13333333333333333,
+        "ci95_paired": [
+          0.03333333333333333,
+          0.25
+        ]
+      }
+    }
+  },
+  "R3D2": {
+    "conditions": {
+      "seed": {
+        "wins": 52,
+        "n": 60,
+        "signatures": 49
+      },
+      "skin": {
+        "wins": 50,
+        "n": 60,
+        "signatures": 49
+      },
+      "structure": {
+        "wins": 51,
+        "n": 60,
+        "signatures": 49
+      }
+    },
+    "gaps": {
+      "seed-skin": {
+        "rate_difference": 0.03333333333333333,
+        "ci95_paired": [
+          -0.08333333333333333,
+          0.15
+        ]
+      },
+      "seed-structure": {
+        "rate_difference": 0.016666666666666666,
+        "ci95_paired": [
+          -0.1,
+          0.13333333333333333
+        ]
+      },
+      "skin-structure": {
+        "rate_difference": -0.016666666666666666,
+        "ci95_paired": [
+          -0.15,
+          0.11666666666666667
+        ]
+      }
+    }
+  }
+}

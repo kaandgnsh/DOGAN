@@ -1,0 +1,21 @@
+# Private benchmark material never enters Git (AD-005)
+private/
+*.private.*
+secrets/
+.env
+.env.*
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Run outputs (registered in EXPERIMENT_REGISTRY.md, archived separately)
+runs/
+artifacts/tmp/

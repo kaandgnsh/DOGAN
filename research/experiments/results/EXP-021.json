@@ -1,0 +1,827 @@
+{
+  "EXP-006b/R": {
+    "feature": "R",
+    "fixed": {
+      "D": "1",
+      "agent": "mitm_L6",
+      "budget": "8"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 3,
+        "wins": 33,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 29,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 19,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 0,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "win_change": -6,
+        "fisher_p_two_sided": 0.056758673959991804,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -4,
+        "fisher_p_two_sided": 0.42246974260902204,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -10,
+        "fisher_p_two_sided": 0.03921004584553153,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-003/D/R2": {
+    "feature": "D",
+    "fixed": {
+      "R": "2",
+      "agent": "search",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 40,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 40,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 0,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-003/D/R3": {
+    "feature": "D",
+    "fixed": {
+      "R": "3",
+      "agent": "search",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 40,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 40,
+        "n": 40
+      },
+      {
+        "level": 3,
+        "wins": 40,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 0,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "win_change": 0,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-013b/O/p4": {
+    "feature": "O",
+    "fixed": {
+      "agent": "infer_p4_fast",
+      "budget": "12"
+    },
+    "cells": [
+      {
+        "level": 2,
+        "wins": 24,
+        "n": 40
+      },
+      {
+        "level": 3,
+        "wins": 15,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 10,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 2,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "win_change": -9,
+        "fisher_p_two_sided": 0.07290580941016589,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -5,
+        "fisher_p_two_sided": 0.33476554905174827,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -8,
+        "fisher_p_two_sided": 0.025204196735209537,
+        "holm_p": 0.7813300987914956
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-013b/O/p8": {
+    "feature": "O",
+    "fixed": {
+      "agent": "infer_p8_fast",
+      "budget": "24"
+    },
+    "cells": [
+      {
+        "level": 2,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 3,
+        "wins": 36,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 25,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 10,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "win_change": -3,
+        "fisher_p_two_sided": 0.3588689791221436,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -11,
+        "fisher_p_two_sided": 0.007542015704126706,
+        "holm_p": 0.2488865182361813
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -15,
+        "fisher_p_two_sided": 0.0014328738241224238,
+        "holm_p": 0.050150583844284835
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-013b/O/p16": {
+    "feature": "O",
+    "fixed": {
+      "agent": "infer_p16_fast",
+      "budget": "48"
+    },
+    "cells": [
+      {
+        "level": 2,
+        "wins": 40,
+        "n": 40
+      },
+      {
+        "level": 3,
+        "wins": 36,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 25,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 10,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "win_change": -4,
+        "fisher_p_two_sided": 0.11556797632746997,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -11,
+        "fisher_p_two_sided": 0.007542015704126706,
+        "holm_p": 0.2488865182361813
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -15,
+        "fisher_p_two_sided": 0.0014328738241224238,
+        "holm_p": 0.050150583844284835
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/S/Dd1/B16": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "1",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 3,
+        "wins": 38,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 33,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 16,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -5,
+        "fisher_p_two_sided": 0.15430427037848568,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -17,
+        "fisher_p_two_sided": 0.00018766364244510918,
+        "holm_p": 0.00675589112802393
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/S/Dd2/B16": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "2",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 4,
+        "wins": 26,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 20,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -6,
+        "fisher_p_two_sided": 0.25802508576623845,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/Dd/S4/B16": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "4",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 33,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 26,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": -7,
+        "fisher_p_two_sided": 0.12627675217136003,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/Dd/S5/B16": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "5",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 16,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 20,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 4,
+        "fisher_p_two_sided": 0.5004808633146027,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": false
+  },
+  "EXP-018/S/Dd1/B32": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "1",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 3,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 34,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": 0,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -5,
+        "fisher_p_two_sided": 0.10840046029919442,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/S/Dd2/B32": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "2",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 4,
+        "wins": 33,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 32,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/Dd/S4/B32": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "4",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 33,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": -6,
+        "fisher_p_two_sided": 0.056758673959991804,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-018/Dd/S5/B32": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "5",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 34,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 32,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": -2,
+        "fisher_p_two_sided": 0.7695310046882384,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/S/Dd1/B16": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "1",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 3,
+        "wins": 37,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 29,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 21,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -8,
+        "fisher_p_two_sided": 0.0367375112615117,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -8,
+        "fisher_p_two_sided": 0.10525660009333908,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/S/Dd2/B16": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "2",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 4,
+        "wins": 25,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 22,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -3,
+        "fisher_p_two_sided": 0.6500085463029872,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/Dd/S4/B16": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "4",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 29,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 25,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": -4,
+        "fisher_p_two_sided": 0.4743405182868184,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/Dd/S5/B16": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "5",
+      "agent": "state_merge",
+      "budget": "16"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 21,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 22,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": false
+  },
+  "EXP-019/S/Dd1/B32": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "1",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 3,
+        "wins": 39,
+        "n": 40
+      },
+      {
+        "level": 4,
+        "wins": 37,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 36,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 3,
+        "to": 4,
+        "win_change": -2,
+        "fisher_p_two_sided": 0.6153213874732861,
+        "holm_p": 1.0
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": -1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/S/Dd2/B32": {
+    "feature": "S",
+    "fixed": {
+      "Dd": "2",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 4,
+        "wins": 36,
+        "n": 40
+      },
+      {
+        "level": 5,
+        "wins": 37,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 4,
+        "to": 5,
+        "win_change": 1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": false
+  },
+  "EXP-019/Dd/S4/B32": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "4",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 37,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 36,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": -1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": true
+  },
+  "EXP-019/Dd/S5/B32": {
+    "feature": "Dd",
+    "fixed": {
+      "S": "5",
+      "agent": "state_merge",
+      "budget": "32"
+    },
+    "cells": [
+      {
+        "level": 1,
+        "wins": 36,
+        "n": 40
+      },
+      {
+        "level": 2,
+        "wins": 37,
+        "n": 40
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "win_change": 1,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ],
+    "observed_nonincreasing": false
+  }
+}

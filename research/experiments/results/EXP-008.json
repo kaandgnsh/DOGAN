@@ -1,0 +1,142 @@
+{
+ "K": 3,
+ "N": 3,
+ "items": 30,
+ "cells": {
+  "infer_p1|O2": {
+   "n": 30,
+   "success": 1,
+   "ci95": [
+    0.001,
+    0.172
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p1|O3": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  },
+  "infer_p1|O4": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  },
+  "infer_p2|O2": {
+   "n": 30,
+   "success": 2,
+   "ci95": [
+    0.008,
+    0.221
+   ],
+   "mean_quality": 0.833
+  },
+  "infer_p2|O3": {
+   "n": 30,
+   "success": 2,
+   "ci95": [
+    0.008,
+    0.221
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p2|O4": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  },
+  "infer_p4|O2": {
+   "n": 30,
+   "success": 18,
+   "ci95": [
+    0.406,
+    0.773
+   ],
+   "mean_quality": 0.944
+  },
+  "infer_p4|O3": {
+   "n": 30,
+   "success": 15,
+   "ci95": [
+    0.313,
+    0.687
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4|O4": {
+   "n": 30,
+   "success": 7,
+   "ci95": [
+    0.099,
+    0.423
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8|O2": {
+   "n": 30,
+   "success": 29,
+   "ci95": [
+    0.828,
+    0.999
+   ],
+   "mean_quality": 0.989
+  },
+  "infer_p8|O3": {
+   "n": 30,
+   "success": 29,
+   "ci95": [
+    0.828,
+    0.999
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8|O4": {
+   "n": 30,
+   "success": 21,
+   "ci95": [
+    0.506,
+    0.853
+   ],
+   "mean_quality": 1.0
+  },
+  "random_program|O2": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  },
+  "random_program|O3": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  },
+  "random_program|O4": {
+   "n": 30,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.116
+   ],
+   "mean_quality": null
+  }
+ }
+}

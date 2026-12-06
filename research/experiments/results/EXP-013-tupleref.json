@@ -1,0 +1,187 @@
+{
+ "K": 3,
+ "N": 3,
+ "items": 20,
+ "cells": {
+  "infer_p1|O2": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p1|O3": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p1|O4": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p1|O5": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p2|O2": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p2|O3": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p2|O4": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p2|O5": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p4|O2": {
+   "n": 20,
+   "success": 10,
+   "ci95": [
+    0.272,
+    0.728
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4|O3": {
+   "n": 20,
+   "success": 4,
+   "ci95": [
+    0.057,
+    0.437
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4|O4": {
+   "n": 20,
+   "success": 3,
+   "ci95": [
+    0.032,
+    0.379
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p4|O5": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "infer_p8|O2": {
+   "n": 20,
+   "success": 18,
+   "ci95": [
+    0.683,
+    0.988
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8|O3": {
+   "n": 20,
+   "success": 15,
+   "ci95": [
+    0.509,
+    0.913
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8|O4": {
+   "n": 20,
+   "success": 8,
+   "ci95": [
+    0.191,
+    0.639
+   ],
+   "mean_quality": 1.0
+  },
+  "infer_p8|O5": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "random_program|O2": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "random_program|O3": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "random_program|O4": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  },
+  "random_program|O5": {
+   "n": 20,
+   "success": 0,
+   "ci95": [
+    0.0,
+    0.168
+   ],
+   "mean_quality": null
+  }
+ }
+}

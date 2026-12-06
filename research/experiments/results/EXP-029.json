@@ -1,0 +1,266 @@
+{
+  "cells": {
+    "S3Dd1|B16": {
+      "wins": 181,
+      "n": 200,
+      "ci95_exact": [
+        0.8556233600231474,
+        0.9418303902748798
+      ],
+      "mean_queries_correct": 8.875
+    },
+    "S3Dd1|B32": {
+      "wins": 195,
+      "n": 200,
+      "ci95_exact": [
+        0.9426256488731541,
+        0.9918338338091575
+      ],
+      "mean_queries_correct": 8.945
+    },
+    "S4Dd1|B16": {
+      "wins": 136,
+      "n": 200,
+      "ci95_exact": [
+        0.6105301149383419,
+        0.7440388123600427
+      ],
+      "mean_queries_correct": 8.36
+    },
+    "S4Dd1|B32": {
+      "wins": 191,
+      "n": 200,
+      "ci95_exact": [
+        0.916297311924146,
+        0.9792195777729956
+      ],
+      "mean_queries_correct": 8.94
+    },
+    "S4Dd2|B16": {
+      "wins": 109,
+      "n": 200,
+      "ci95_exact": [
+        0.4732592475189884,
+        0.6153869579610832
+      ],
+      "mean_queries_correct": 8.125
+    },
+    "S4Dd2|B32": {
+      "wins": 167,
+      "n": 200,
+      "ci95_exact": [
+        0.7761565322881794,
+        0.8836168800419462
+      ],
+      "mean_queries_correct": 8.685
+    },
+    "S5Dd1|B16": {
+      "wins": 98,
+      "n": 200,
+      "ci95_exact": [
+        0.4188225152054853,
+        0.5614782774378336
+      ],
+      "mean_queries_correct": 7.915
+    },
+    "S5Dd1|B32": {
+      "wins": 161,
+      "n": 200,
+      "ci95_exact": [
+        0.7432143124734407,
+        0.857508125220941
+      ],
+      "mean_queries_correct": 8.74
+    },
+    "S5Dd2|B16": {
+      "wins": 85,
+      "n": 200,
+      "ci95_exact": [
+        0.35556117725870534,
+        0.4966958681651902
+      ],
+      "mean_queries_correct": 7.89
+    },
+    "S5Dd2|B32": {
+      "wins": 154,
+      "n": 200,
+      "ci95_exact": [
+        0.7053936054340193,
+        0.8264191371984101
+      ],
+      "mean_queries_correct": 8.685
+    }
+  },
+  "comparisons": [
+    {
+      "axis": "S",
+      "lower": [
+        3,
+        1
+      ],
+      "higher": [
+        4,
+        1
+      ],
+      "budget": 16,
+      "lower_wins": 181,
+      "higher_wins": 136,
+      "difference": -0.225,
+      "fisher_p_two_sided": 3.09502216240108e-08,
+      "holm_p": 3.0950221624010796e-07
+    },
+    {
+      "axis": "S",
+      "lower": [
+        3,
+        1
+      ],
+      "higher": [
+        4,
+        1
+      ],
+      "budget": 32,
+      "lower_wins": 195,
+      "higher_wins": 191,
+      "difference": -0.02,
+      "fisher_p_two_sided": 0.4155335222430817,
+      "holm_p": 0.8310670444861634
+    },
+    {
+      "axis": "S",
+      "lower": [
+        4,
+        1
+      ],
+      "higher": [
+        5,
+        1
+      ],
+      "budget": 16,
+      "lower_wins": 136,
+      "higher_wins": 98,
+      "difference": -0.19,
+      "fisher_p_two_sided": 0.00016569255147580526,
+      "holm_p": 0.001159847860330637
+    },
+    {
+      "axis": "S",
+      "lower": [
+        4,
+        1
+      ],
+      "higher": [
+        5,
+        1
+      ],
+      "budget": 32,
+      "lower_wins": 191,
+      "higher_wins": 161,
+      "difference": -0.15,
+      "fisher_p_two_sided": 4.3382086027871036e-06,
+      "holm_p": 3.904387742508393e-05
+    },
+    {
+      "axis": "S",
+      "lower": [
+        4,
+        2
+      ],
+      "higher": [
+        5,
+        2
+      ],
+      "budget": 16,
+      "lower_wins": 109,
+      "higher_wins": 85,
+      "difference": -0.12,
+      "fisher_p_two_sided": 0.02127301082264474,
+      "holm_p": 0.1063650541132237
+    },
+    {
+      "axis": "S",
+      "lower": [
+        4,
+        2
+      ],
+      "higher": [
+        5,
+        2
+      ],
+      "budget": 32,
+      "lower_wins": 167,
+      "higher_wins": 154,
+      "difference": -0.065,
+      "fisher_p_two_sided": 0.13144724147031459,
+      "holm_p": 0.5257889658812583
+    },
+    {
+      "axis": "Dd",
+      "lower": [
+        4,
+        1
+      ],
+      "higher": [
+        4,
+        2
+      ],
+      "budget": 16,
+      "lower_wins": 136,
+      "higher_wins": 109,
+      "difference": -0.135,
+      "fisher_p_two_sided": 0.007527123095657498,
+      "holm_p": 0.04516273857394498
+    },
+    {
+      "axis": "Dd",
+      "lower": [
+        4,
+        1
+      ],
+      "higher": [
+        4,
+        2
+      ],
+      "budget": 32,
+      "lower_wins": 191,
+      "higher_wins": 167,
+      "difference": -0.12,
+      "fisher_p_two_sided": 0.00012331140127796404,
+      "holm_p": 0.0009864912102237123
+    },
+    {
+      "axis": "Dd",
+      "lower": [
+        5,
+        1
+      ],
+      "higher": [
+        5,
+        2
+      ],
+      "budget": 16,
+      "lower_wins": 98,
+      "higher_wins": 85,
+      "difference": -0.065,
+      "fisher_p_two_sided": 0.2284078058211306,
+      "holm_p": 0.6852234174633918
+    },
+    {
+      "axis": "Dd",
+      "lower": [
+        5,
+        1
+      ],
+      "higher": [
+        5,
+        2
+      ],
+      "budget": 32,
+      "lower_wins": 161,
+      "higher_wins": 154,
+      "difference": -0.035,
+      "fisher_p_two_sided": 0.463474394910381,
+      "holm_p": 0.8310670444861634
+    }
+  ]
+}

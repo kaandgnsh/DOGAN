@@ -1,0 +1,65 @@
+{
+ "A_bias_vs_n": {
+  "true_t_star": 5.5,
+  "true_integer_level": 5.0,
+  "by_n": {
+   "10": {
+    "lcb_rule_mean": 0.0,
+    "fitted_mean": 5.484,
+    "fitted_rmse": 0.456
+   },
+   "20": {
+    "lcb_rule_mean": 3.192,
+    "fitted_mean": 5.521,
+    "fitted_rmse": 0.297
+   },
+   "30": {
+    "lcb_rule_mean": 4.065,
+    "fitted_mean": 5.505,
+    "fitted_rmse": 0.235
+   },
+   "50": {
+    "lcb_rule_mean": 4.343,
+    "fitted_mean": 5.51,
+    "fitted_rmse": 0.182
+   },
+   "100": {
+    "lcb_rule_mean": 4.558,
+    "fitted_mean": 5.492,
+    "fitted_rmse": 0.132
+   }
+  }
+ },
+ "B_cluster_coverage": {
+  "target": "marginal t*_0.8 under structure random effect",
+  "target_value": 5.325,
+  "sigma_struct": 0.8,
+  "by_design": {
+   "n20_structs4": {
+    "coverage_iid": 0.92,
+    "coverage_cluster": 0.895,
+    "width_iid": 1.156,
+    "width_cluster": 1.129
+   },
+   "n50_structs5": {
+    "coverage_iid": 0.82,
+    "coverage_cluster": 0.84,
+    "width_iid": 0.742,
+    "width_cluster": 0.85
+   },
+   "n100_structs10": {
+    "coverage_iid": 0.86,
+    "coverage_cluster": 0.9,
+    "width_iid": 0.52,
+    "width_cluster": 0.636
+   }
+  }
+ },
+ "C_amalgamation_identification": {
+  "reliability_agent": 0.85,
+  "structural_agent": 0.995,
+  "n_items": 400,
+  "coupling": 2.5,
+  "split": "50/50 train/test"
+ }
+}

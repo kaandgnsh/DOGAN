@@ -1,0 +1,29 @@
+{
+ "hrd v1 {'A': 3, 'V': 3, 'R': 2, 'D': 1}": {
+  "C1_determinism": true,
+  "C2_certificate": true,
+  "C5_verifier": true,
+  "C7_p_win_random": 6.969171937625632e-08,
+  "C7_method": "certified",
+  "C7_pass": true,
+  "C8": "not applicable (no held-out generator variants yet)"
+ },
+ "isa v3 {'K': 3, 'N': 3, 'O': 4}": {
+  "C1_determinism": true,
+  "C2_certificate": true,
+  "C5_verifier": true,
+  "C7_p_win_random": 6.047597823416218e-08,
+  "C7_method": "upper bound, worst of 5 items (exact L<=3 + MC L=4,5, n=40000): 2 target(s), MC wins at L=4,5 per target [[2, 27], [13, 25]]",
+  "C7_pass": true,
+  "C8": "not applicable (no held-out generator variants yet)"
+ },
+ "xfer v2 {'S': 4, 'A': 2, 'Dd': 1}": {
+  "C1_determinism": true,
+  "C2_certificate": true,
+  "C5_verifier": true,
+  "C7_p_win_random": 5.080526342529086e-05,
+  "C7_method": "certified",
+  "C7_pass": true,
+  "C8": "not applicable (no held-out generator variants yet)"
+ }
+}

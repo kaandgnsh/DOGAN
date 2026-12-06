@@ -1,0 +1,230 @@
+{
+  "hrd|A|B8": {
+    "fixed": {
+      "V": 3,
+      "R": 2,
+      "D": 1
+    },
+    "cells": [
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 60,
+        "invalid": 0
+      },
+      {
+        "level": 4,
+        "n": 60,
+        "wins": 51,
+        "invalid": 0
+      },
+      {
+        "level": 5,
+        "n": 60,
+        "wins": 52,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 3,
+        "to": 4,
+        "difference": -0.15,
+        "fisher_p_two_sided": 0.0028275257775291726,
+        "holm_p": 0.02262020622023338
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "difference": 0.016666666666666666,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      }
+    ]
+  },
+  "hrd|V|B8": {
+    "fixed": {
+      "A": 4,
+      "R": 2,
+      "D": 1
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 60,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 51,
+        "invalid": 0
+      },
+      {
+        "level": 4,
+        "n": 60,
+        "wins": 39,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.15,
+        "fisher_p_two_sided": 0.0028275257775291726,
+        "holm_p": 0.02262020622023338
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "difference": -0.2,
+        "fisher_p_two_sided": 0.01948898301840569,
+        "holm_p": 0.11693389811043414
+      }
+    ]
+  },
+  "isa|K|B24": {
+    "fixed": {
+      "N": 3,
+      "O": 2
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 58,
+        "invalid": 1
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 57,
+        "invalid": 1
+      },
+      {
+        "level": 4,
+        "n": 60,
+        "wins": 59,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.016666666666666666,
+        "fisher_p_two_sided": 1.0,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "difference": 0.03333333333333333,
+        "fisher_p_two_sided": 0.6186166774402069,
+        "holm_p": 1.0
+      }
+    ]
+  },
+  "isa|N|B24": {
+    "fixed": {
+      "K": 3,
+      "O": 2
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 60,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 57,
+        "invalid": 1
+      },
+      {
+        "level": 4,
+        "n": 60,
+        "wins": 50,
+        "invalid": 7
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.05,
+        "fisher_p_two_sided": 0.24369747899159666,
+        "holm_p": 0.9747899159663866
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "difference": -0.11666666666666667,
+        "fisher_p_two_sided": 0.07479871385007801,
+        "holm_p": 0.37399356925039007
+      }
+    ]
+  },
+  "xfer|A|B16": {
+    "fixed": {
+      "S": 4,
+      "Dd": 1
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 48,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 8,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.6666666666666666,
+        "fisher_p_two_sided": 1.0024716322944937e-13,
+        "holm_p": 1.0024716322944936e-12
+      }
+    ]
+  },
+  "xfer|A|B32": {
+    "fixed": {
+      "S": 4,
+      "Dd": 1
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 58,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 21,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.6166666666666667,
+        "fisher_p_two_sided": 1.2871959666726442e-13,
+        "holm_p": 1.1584763700053797e-12
+      }
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+ "S3Dd1|B2": {
+  "scratch": {
+   "success": 5,
+   "n": 40,
+   "ci95": [
+    0.055,
+    0.261
+   ]
+  },
+  "matched": {
+   "success": 35,
+   "n": 40,
+   "ci95": [
+    0.739,
+    0.945
+   ]
+  },
+  "placebo": {
+   "success": 5,
+   "n": 40,
+   "ci95": [
+    0.055,
+    0.261
+   ]
+  },
+  "gain": 0.75,
+  "transfer_cost": 0.0
+ },
+ "S3Dd1|B4": {
+  "scratch": {
+   "success": 9,
+   "n": 40,
+   "ci95": [
+    0.123,
+    0.375
+   ]
+  },
+  "matched": {
+   "success": 35,
+   "n": 40,
+   "ci95": [
+    0.739,
+    0.945
+   ]
+  },
+  "placebo": {
+   "success": 4,
+   "n": 40,
+   "ci95": [
+    0.04,
+    0.231
+   ]
+  },
+  "gain": 0.775,
+  "transfer_cost": 0.125
+ },
+ "S3Dd1|B8": {
+  "scratch": {
+   "success": 10,
+   "n": 40,
+   "ci95": [
+    0.142,
+    0.402
+   ]
+  },
+  "matched": {
+   "success": 35,
+   "n": 40,
+   "ci95": [
+    0.739,
+    0.945
+   ]
+  },
+  "placebo": {
+   "success": 9,
+   "n": 40,
+   "ci95": [
+    0.123,
+    0.375
+   ]
+  },
+  "gain": 0.65,
+  "transfer_cost": 0.025
+ },
+ "S3Dd1|B16": {
+  "scratch": {
+   "success": 19,
+   "n": 40,
+   "ci95": [
+    0.329,
+    0.625
+   ]
+  },
+  "matched": {
+   "success": 35,
+   "n": 40,
+   "ci95": [
+    0.739,
+    0.945
+   ]
+  },
+  "placebo": {
+   "success": 10,
+   "n": 40,
+   "ci95": [
+    0.142,
+    0.402
+   ]
+  },
+  "gain": 0.625,
+  "transfer_cost": 0.225
+ },
+ "S4Dd1|B2": {
+  "scratch": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "matched": {
+   "success": 34,
+   "n": 40,
+   "ci95": [
+    0.709,
+    0.929
+   ]
+  },
+  "placebo": {
+   "success": 2,
+   "n": 40,
+   "ci95": [
+    0.014,
+    0.165
+   ]
+  },
+  "gain": 0.8,
+  "transfer_cost": -0.05
+ },
+ "S4Dd1|B4": {
+  "scratch": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "matched": {
+   "success": 32,
+   "n": 40,
+   "ci95": [
+    0.652,
+    0.895
+   ]
+  },
+  "placebo": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "gain": 0.775,
+  "transfer_cost": 0.0
+ },
+ "S4Dd1|B8": {
+  "scratch": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "matched": {
+   "success": 32,
+   "n": 40,
+   "ci95": [
+    0.652,
+    0.895
+   ]
+  },
+  "placebo": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "gain": 0.775,
+  "transfer_cost": -0.025
+ },
+ "S4Dd1|B16": {
+  "scratch": {
+   "success": 5,
+   "n": 40,
+   "ci95": [
+    0.055,
+    0.261
+   ]
+  },
+  "matched": {
+   "success": 32,
+   "n": 40,
+   "ci95": [
+    0.652,
+    0.895
+   ]
+  },
+  "placebo": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "gain": 0.8,
+  "transfer_cost": 0.125
+ },
+ "S4Dd2|B2": {
+  "scratch": {
+   "success": 2,
+   "n": 40,
+   "ci95": [
+    0.014,
+    0.165
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 5,
+   "n": 40,
+   "ci95": [
+    0.055,
+    0.261
+   ]
+  },
+  "gain": 0.775,
+  "transfer_cost": -0.075
+ },
+ "S4Dd2|B4": {
+  "scratch": {
+   "success": 10,
+   "n": 40,
+   "ci95": [
+    0.142,
+    0.402
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 3,
+   "n": 40,
+   "ci95": [
+    0.026,
+    0.199
+   ]
+  },
+  "gain": 0.825,
+  "transfer_cost": 0.175
+ },
+ "S4Dd2|B8": {
+  "scratch": {
+   "success": 11,
+   "n": 40,
+   "ci95": [
+    0.161,
+    0.428
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 10,
+   "n": 40,
+   "ci95": [
+    0.142,
+    0.402
+   ]
+  },
+  "gain": 0.65,
+  "transfer_cost": 0.025
+ },
+ "S4Dd2|B16": {
+  "scratch": {
+   "success": 16,
+   "n": 40,
+   "ci95": [
+    0.263,
+    0.554
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 11,
+   "n": 40,
+   "ci95": [
+    0.161,
+    0.428
+   ]
+  },
+  "gain": 0.625,
+  "transfer_cost": 0.125
+ },
+ "S5Dd1|B2": {
+  "scratch": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "gain": 0.9,
+  "transfer_cost": 0.0
+ },
+ "S5Dd1|B4": {
+  "scratch": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 0,
+   "n": 40,
+   "ci95": [
+    -0.0,
+    0.088
+   ]
+  },
+  "gain": 0.9,
+  "transfer_cost": 0.025
+ },
+ "S5Dd1|B8": {
+  "scratch": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "matched": {
+   "success": 36,
+   "n": 40,
+   "ci95": [
+    0.769,
+    0.96
+   ]
+  },
+  "placebo": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "gain": 0.875,
+  "transfer_cost": 0.0
+ },
+ "S5Dd1|B16": {
+  "scratch": {
+   "success": 4,
+   "n": 40,
+   "ci95": [
+    0.04,
+    0.231
+   ]
+  },
+  "matched": {
+   "success": 35,
+   "n": 40,
+   "ci95": [
+    0.739,
+    0.945
+   ]
+  },
+  "placebo": {
+   "success": 1,
+   "n": 40,
+   "ci95": [
+    0.004,
+    0.129
+   ]
+  },
+  "gain": 0.85,
+  "transfer_cost": 0.075
+ },
+ "S5Dd2|B2": {
+  "scratch": {
+   "success": 2,
+   "n": 40,
+   "ci95": [
+    0.014,
+    0.165
+   ]
+  },
+  "matched": {
+   "success": 29,
+   "n": 40,
+   "ci95": [
+    0.572,
+    0.839
+   ]
+  },
+  "placebo": {
+   "success": 2,
+   "n": 40,
+   "ci95": [
+    0.014,
+    0.165
+   ]
+  },
+  "gain": 0.675,
+  "transfer_cost": 0.0
+ },
+ "S5Dd2|B4": {
+  "scratch": {
+   "success": 6,
+   "n": 40,
+   "ci95": [
+    0.071,
+    0.291
+   ]
+  },
+  "matched": {
+   "success": 29,
+   "n": 40,
+   "ci95": [
+    0.572,
+    0.839
+   ]
+  },
+  "placebo": {
+   "success": 2,
+   "n": 40,
+   "ci95": [
+    0.014,
+    0.165
+   ]
+  },
+  "gain": 0.675,
+  "transfer_cost": 0.1
+ },
+ "S5Dd2|B8": {
+  "scratch": {
+   "success": 6,
+   "n": 40,
+   "ci95": [
+    0.071,
+    0.291
+   ]
+  },
+  "matched": {
+   "success": 29,
+   "n": 40,
+   "ci95": [
+    0.572,
+    0.839
+   ]
+  },
+  "placebo": {
+   "success": 6,
+   "n": 40,
+   "ci95": [
+    0.071,
+    0.291
+   ]
+  },
+  "gain": 0.575,
+  "transfer_cost": 0.0
+ },
+ "S5Dd2|B16": {
+  "scratch": {
+   "success": 7,
+   "n": 40,
+   "ci95": [
+    0.087,
+    0.32
+   ]
+  },
+  "matched": {
+   "success": 29,
+   "n": 40,
+   "ci95": [
+    0.572,
+    0.839
+   ]
+  },
+  "placebo": {
+   "success": 6,
+   "n": 40,
+   "ci95": [
+    0.071,
+    0.291
+   ]
+  },
+  "gain": 0.575,
+  "transfer_cost": 0.025
+ }
+}

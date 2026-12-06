@@ -1,0 +1,221 @@
+{
+ "note": "x = R in {1,2,3}; estimates censored to [1,3]",
+ "fits": {
+  "identity|B4|tau0.5": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "identity|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "identity|B8|tau0.5": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    3.0
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "identity|B8|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    3.0
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "identity|B16|tau0.5": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.44
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "identity|B16|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.0
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "search_L1|B4|tau0.5": {
+   "t_star": 1.32,
+   "ci": [
+    1.14,
+    1.46
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L1|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.08
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "search_L1|B8|tau0.5": {
+   "t_star": 1.57,
+   "ci": [
+    1.49,
+    1.66
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L1|B8|tau0.8": {
+   "t_star": 1.16,
+   "ci": [
+    1.0,
+    1.34
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L1|B16|tau0.5": {
+   "t_star": 1.94,
+   "ci": [
+    1.79,
+    2.1
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L1|B16|tau0.8": {
+   "t_star": 1.16,
+   "ci": [
+    1.0,
+    1.38
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B4|tau0.5": {
+   "t_star": 2.01,
+   "ci": [
+    1.8,
+    2.19
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B4|tau0.8": {
+   "t_star": 1.23,
+   "ci": [
+    1.0,
+    1.52
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B8|tau0.5": {
+   "t_star": 2.6,
+   "ci": [
+    2.5,
+    2.74
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B8|tau0.8": {
+   "t_star": 2.32,
+   "ci": [
+    2.19,
+    2.49
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B16|tau0.5": {
+   "t_star": 2.86,
+   "ci": [
+    2.81,
+    2.91
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L2|B16|tau0.8": {
+   "t_star": 2.69,
+   "ci": [
+    2.65,
+    2.73
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L3|B4|tau0.5": {
+   "t_star": 2.26,
+   "ci": [
+    1.97,
+    2.54
+   ],
+   "censored": null,
+   "n": 240
+  },
+  "search_L3|B4|tau0.8": {
+   "t_star": 1.0,
+   "ci": [
+    1.0,
+    1.46
+   ],
+   "censored": "below",
+   "n": 240
+  },
+  "search_L3|B8|tau0.5": {
+   "t_star": 3.0,
+   "ci": [
+    3.0,
+    3.0
+   ],
+   "censored": "above",
+   "n": 240
+  },
+  "search_L3|B8|tau0.8": {
+   "t_star": 3.0,
+   "ci": [
+    3.0,
+    3.0
+   ],
+   "censored": "above",
+   "n": 240
+  },
+  "search_L3|B16|tau0.5": {
+   "t_star": 3.0,
+   "ci": [
+    3.0,
+    3.0
+   ],
+   "censored": "above",
+   "n": 240
+  },
+  "search_L3|B16|tau0.8": {
+   "t_star": 3.0,
+   "ci": [
+    3.0,
+    3.0
+   ],
+   "censored": "above",
+   "n": 240
+  }
+ }
+}

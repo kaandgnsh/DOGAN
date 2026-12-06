@@ -1,0 +1,216 @@
+{
+ "_comment": "Free endpoints considered by DOGAN. status=candidate means: documented as free by third-party sources on 2026-11-29 but NOT yet confirmed by the operator in the provider console. ZeroCostGuard refuses any model that the operator has not confirmed locally (dogan free confirm). Limits are the guard's own conservative caps, set at or below the reported free quota; the guard stops at them and never falls back to another model or a paid tier.",
+ "policy_version": "1",
+ "providers": [
+  {
+   "id": "groq",
+   "base_url": "https://api.groq.com/openai/v1",
+   "key_env": "GROQ_API_KEY",
+   "signup_url": "https://console.groq.com/keys",
+   "limits_url": "https://console.groq.com/settings/limits",
+   "terms_url": "https://console.groq.com/docs/legal",
+   "card_required": false,
+   "trains_on_inputs": false,
+   "trains_on_inputs_basis": "services agreement reportedly prohibits training on inputs/outputs; zero data retention can be enabled in Data Controls",
+   "models": [
+    {
+     "model_id": "openai/gpt-oss-120b",
+     "status": "candidate",
+     "limits": {
+      "rpm": 25,
+      "rpd": 900,
+      "tpm": 7000,
+      "tpd": 180000
+     },
+     "reported_free_quota": "30 RPM, 1000 RPD, 8000 TPM, 200000 TPD (third-party, 2026-11)",
+     "version_pinnable": false
+    }
+   ],
+   "note": "operator key returned 401 on 2026-11-29 (revoked or expired); a new free key is needed"
+  },
+  {
+   "id": "nvidia",
+   "base_url": "https://integrate.api.nvidia.com/v1",
+   "key_env": "NVIDIA_API_KEY",
+   "signup_url": "https://build.nvidia.com/",
+   "limits_url": "https://build.nvidia.com/",
+   "terms_url": "https://build.nvidia.com/",
+   "card_required": false,
+   "trains_on_inputs": null,
+   "trains_on_inputs_basis": "not established; free access is described as for evaluation, not production",
+   "models": [
+    {
+     "model_id": "openai/gpt-oss-120b",
+     "status": "candidate",
+     "limits": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "about 40 RPM, no published daily cap (third-party, 2026-11)",
+     "version_pinnable": false
+    }
+   ]
+  },
+  {
+   "id": "openrouter",
+   "base_url": "https://openrouter.ai/api/v1",
+   "key_env": "OPENROUTER_API_KEY",
+   "signup_url": "https://openrouter.ai/keys",
+   "limits_url": "https://openrouter.ai/docs/api-reference/limits",
+   "terms_url": "https://openrouter.ai/terms",
+   "card_required": false,
+   "trains_on_inputs": null,
+   "trains_on_inputs_basis": "depends on the upstream provider of each :free endpoint; check per model",
+   "models": [
+    {
+     "model_id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+     "status": "verified",
+     "limits": {
+      "rpm": 10,
+      "rpd": 45,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "price 0/0 in OpenRouter /api/v1/models and key is_free_tier=true (checked via API 2026-11-29); account-wide 50 RPD shared by all :free models, enforced as a provider-wide cap of 45/day (shared_limits)",
+     "version_pinnable": false
+    },
+    {
+     "model_id": "google/gemma-4-31b-it:free",
+     "status": "verified",
+     "limits": {
+      "rpm": 10,
+      "rpd": 45,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "price 0/0 in OpenRouter /api/v1/models and key is_free_tier=true (checked via API 2026-11-29); account-wide 50 RPD shared by all :free models, enforced as a provider-wide cap of 45/day (shared_limits)",
+     "version_pinnable": false
+    },
+    {
+     "model_id": "nvidia/nemotron-3.5-super-vl:free",
+     "status": "verified",
+     "limits": {
+      "rpm": 10,
+      "rpd": 45,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "price 0/0 in OpenRouter /api/v1/models and key is_free_tier=true (checked via API 2026-11-29); account-wide 50 RPD shared by all :free models, enforced as a provider-wide cap of 45/day (shared_limits)",
+     "version_pinnable": false
+    },
+    {
+     "model_id": "baidu/ernie-5.5-flash-preview:free",
+     "status": "verified",
+     "limits": {
+      "rpm": 10,
+      "rpd": 45,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "price 0/0 in OpenRouter /api/v1/models and key is_free_tier=true (checked via API 2026-11-29); account-wide 50 RPD shared by all :free models, enforced as a provider-wide cap of 45/day (shared_limits)",
+     "version_pinnable": false
+    }
+   ],
+   "note": "openai/gpt-oss-120b:free was not offered on 2026-11-29. The operator's key has a $1 credit limit, so paid models are reachable with it: only the ':free' entries above may be called (ZeroCostGuard).",
+   "shared_limits": {
+    "rpd": 45
+   }
+  },
+  {
+   "id": "google-ai-studio",
+   "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "key_env": "GEMINI_API_KEY",
+   "signup_url": "https://aistudio.google.com/apikey",
+   "limits_url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+   "terms_url": "https://ai.google.dev/gemini-api/terms",
+   "card_required": false,
+   "trains_on_inputs": true,
+   "trains_on_inputs_basis": "unpaid-tier content may be used to improve Google products and read by human reviewers (outside EEA/CH/UK)",
+   "models": [
+    {
+     "model_id": "gemini-flash-latest",
+     "status": "candidate",
+     "limits": {
+      "rpm": 4,
+      "rpd": 18,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "per project, shown in AI Studio; reports range from 20 to 1500 RPD (third-party, 2026-11)",
+     "version_pinnable": false
+    }
+   ],
+   "note": "operator key valid on 2026-11-29 (lists gemini-2.5/3 flash and gemma-4 models). Not confirmed: free status depends on no billing account being linked to the project, which the API does not show"
+  },
+  {
+   "id": "mistral",
+   "base_url": "https://api.mistral.ai/v1",
+   "key_env": "MISTRAL_API_KEY",
+   "signup_url": "https://console.mistral.ai/api-keys",
+   "limits_url": "https://admin.mistral.ai/",
+   "terms_url": "https://mistral.ai/terms",
+   "card_required": false,
+   "trains_on_inputs": true,
+   "trains_on_inputs_basis": "free plan trains on inputs by default; opt-out in the admin console privacy settings",
+   "models": [
+    {
+     "model_id": "mistral-small-latest",
+     "status": "candidate",
+     "limits": {
+      "rpm": 1,
+      "rpd": 500,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "visible only in the admin console; older reports 1 RPS (third-party, 2026-11)",
+     "version_pinnable": false
+    }
+   ]
+  },
+  {
+   "id": "github-models",
+   "base_url": "https://models.github.ai/inference",
+   "key_env": "GITHUB_TOKEN",
+   "signup_url": "https://github.com/marketplace/models",
+   "limits_url": "https://docs.github.com/en/github-models",
+   "terms_url": "https://docs.github.com/en/site-policy",
+   "card_required": false,
+   "trains_on_inputs": null,
+   "trains_on_inputs_basis": "not established",
+   "models": [
+    {
+     "model_id": "openai/gpt-4.1-mini",
+     "status": "candidate",
+     "limits": {
+      "rpm": 10,
+      "rpd": 140,
+      "tpm": null,
+      "tpd": null
+     },
+     "reported_free_quota": "about 150 RPD low tier, 50 RPD high tier, 8k in / 4k out tokens per request (third-party, 2026-11; public preview)",
+     "version_pinnable": false
+    }
+   ]
+  },
+  {
+   "id": "ollama-local",
+   "base_url": "http://127.0.0.1:11434",
+   "key_env": null,
+   "signup_url": "https://ollama.com/",
+   "limits_url": null,
+   "terms_url": null,
+   "card_required": false,
+   "trains_on_inputs": false,
+   "trains_on_inputs_basis": "runs on the operator's machine; nothing leaves it",
+   "models": []
+  }
+ ],
+ "excluded": [
+  {
+   "id": "cerebras",
+   "reason": "no standing free tier in 2026: one-time $5 trial credit that requires a payment method (third-party, 2026-11)"
+  }
+ ]
+}

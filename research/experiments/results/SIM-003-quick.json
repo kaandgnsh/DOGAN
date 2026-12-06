@@ -1,0 +1,74 @@
+{
+ "target_marginal_t": 5.325,
+ "sigma": 0.8,
+ "reps": 40,
+ "boots": 100,
+ "designs": {
+  "n20_per_level": {
+   "percentile": {
+    "coverage": 0.975,
+    "mc_se": 0.034,
+    "mean_width": 1.164
+   },
+   "basic": {
+    "coverage": 0.95,
+    "mc_se": 0.034,
+    "mean_width": 1.164
+   },
+   "delta": {
+    "coverage": 1.0,
+    "mc_se": 0.034,
+    "mean_width": 1.207
+   },
+   "profile": {
+    "coverage": 0.975,
+    "mc_se": 0.034,
+    "mean_width": 1.224
+   }
+  },
+  "n50_per_level": {
+   "percentile": {
+    "coverage": 0.875,
+    "mc_se": 0.034,
+    "mean_width": 0.723
+   },
+   "basic": {
+    "coverage": 0.925,
+    "mc_se": 0.034,
+    "mean_width": 0.723
+   },
+   "delta": {
+    "coverage": 0.9,
+    "mc_se": 0.034,
+    "mean_width": 0.754
+   },
+   "profile": {
+    "coverage": 0.9,
+    "mc_se": 0.034,
+    "mean_width": 0.758
+   }
+  },
+  "n100_per_level": {
+   "percentile": {
+    "coverage": 0.9,
+    "mc_se": 0.034,
+    "mean_width": 0.503
+   },
+   "basic": {
+    "coverage": 0.925,
+    "mc_se": 0.034,
+    "mean_width": 0.503
+   },
+   "delta": {
+    "coverage": 0.925,
+    "mc_se": 0.034,
+    "mean_width": 0.531
+   },
+   "profile": {
+    "coverage": 0.925,
+    "mc_se": 0.034,
+    "mean_width": 0.533
+   }
+  }
+ }
+}

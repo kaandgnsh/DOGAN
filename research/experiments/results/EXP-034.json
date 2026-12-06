@@ -1,0 +1,263 @@
+{
+  "hrd|gemma4-e4b-sansursuz": {
+    "source": "EXP-004-ollama_gemma4-e4b-sansursuz_latest.jsonl",
+    "model": "ollama:gemma4-e4b-sansursuz:latest",
+    "archived_versions": {
+      "generator_version": [],
+      "harness_version": [],
+      "prompt_version": []
+    },
+    "total_descriptive": {
+      "n": 30,
+      "success": 1,
+      "fail": 29,
+      "invalid_interface": 0,
+      "malformed_turns": 0,
+      "refusals": 0
+    },
+    "cells": {
+      "R1D1": {
+        "n": 10,
+        "success": 0,
+        "fail": 10,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.0,
+          0.3084971078187608
+        ]
+      },
+      "R2D1": {
+        "n": 10,
+        "success": 0,
+        "fail": 10,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.0,
+          0.3084971078187608
+        ]
+      },
+      "R2D2": {
+        "n": 10,
+        "success": 1,
+        "fail": 9,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.002528578544461787,
+          0.4450161170281954
+        ]
+      }
+    }
+  },
+  "hrd|qwen3.5-9b-sansursuz": {
+    "source": "EXP-004-ollama_qwen3.5-9b-sansursuz_latest.jsonl",
+    "model": "ollama:qwen3.5-9b-sansursuz:latest",
+    "archived_versions": {
+      "generator_version": [],
+      "harness_version": [],
+      "prompt_version": []
+    },
+    "total_descriptive": {
+      "n": 30,
+      "success": 2,
+      "fail": 28,
+      "invalid_interface": 0,
+      "malformed_turns": 0,
+      "refusals": 0
+    },
+    "cells": {
+      "R1D1": {
+        "n": 10,
+        "success": 0,
+        "fail": 10,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.0,
+          0.3084971078187608
+        ]
+      },
+      "R2D1": {
+        "n": 10,
+        "success": 1,
+        "fail": 9,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.002528578544461787,
+          0.4450161170281954
+        ]
+      },
+      "R2D2": {
+        "n": 10,
+        "success": 1,
+        "fail": 9,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.002528578544461787,
+          0.4450161170281954
+        ]
+      }
+    }
+  },
+  "isa|gemma4-e4b-sansursuz": {
+    "source": "EXP-011c-isa-gemma4-e4b-sansursuz_latest.jsonl",
+    "model": "ollama:gemma4-e4b-sansursuz:latest@think=off",
+    "archived_versions": {
+      "generator_version": [
+        "3"
+      ],
+      "harness_version": [
+        "2"
+      ],
+      "prompt_version": [
+        "4"
+      ]
+    },
+    "total_descriptive": {
+      "n": 10,
+      "success": 0,
+      "fail": 10,
+      "invalid_interface": 0,
+      "malformed_turns": 12,
+      "refusals": 0
+    },
+    "cells": {
+      "K=3,N=3,O=2": {
+        "n": 10,
+        "success": 0,
+        "fail": 10,
+        "invalid_interface": 0,
+        "malformed_turns": 12,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.0,
+          0.3084971078187608
+        ]
+      }
+    }
+  },
+  "isa|qwen3.5-9b-sansursuz": {
+    "source": "EXP-011c-isa-qwen3.5-9b-sansursuz_latest.jsonl",
+    "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off",
+    "archived_versions": {
+      "generator_version": [
+        "3"
+      ],
+      "harness_version": [
+        "2"
+      ],
+      "prompt_version": [
+        "4"
+      ]
+    },
+    "total_descriptive": {
+      "n": 10,
+      "success": 0,
+      "fail": 10,
+      "invalid_interface": 0,
+      "malformed_turns": 8,
+      "refusals": 0
+    },
+    "cells": {
+      "K=3,N=3,O=2": {
+        "n": 10,
+        "success": 0,
+        "fail": 10,
+        "invalid_interface": 0,
+        "malformed_turns": 8,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.0,
+          0.3084971078187608
+        ]
+      }
+    }
+  },
+  "xfer|gemma4-e4b-sansursuz": {
+    "source": "EXP-011-xfer-gemma4-e4b-sansursuz_latest.jsonl",
+    "model": "ollama:gemma4-e4b-sansursuz:latest@think=off",
+    "archived_versions": {
+      "generator_version": [
+        "2"
+      ],
+      "harness_version": [],
+      "prompt_version": [
+        "1"
+      ]
+    },
+    "total_descriptive": {
+      "n": 10,
+      "success": 1,
+      "fail": 9,
+      "invalid_interface": 0,
+      "malformed_turns": 0,
+      "refusals": 0
+    },
+    "cells": {
+      "A=2,Dd=1,S=3": {
+        "n": 10,
+        "success": 1,
+        "fail": 9,
+        "invalid_interface": 0,
+        "malformed_turns": 0,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.002528578544461787,
+          0.4450161170281954
+        ]
+      }
+    }
+  },
+  "xfer|qwen3.5-9b-sansursuz": {
+    "source": "EXP-011-xfer-qwen3.5-9b-sansursuz_latest.jsonl",
+    "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off",
+    "archived_versions": {
+      "generator_version": [
+        "2"
+      ],
+      "harness_version": [],
+      "prompt_version": []
+    },
+    "total_descriptive": {
+      "n": 10,
+      "success": 1,
+      "fail": 8,
+      "invalid_interface": 1,
+      "malformed_turns": 9,
+      "refusals": 0
+    },
+    "cells": {
+      "A=2,Dd=1,S=3": {
+        "n": 10,
+        "success": 1,
+        "fail": 8,
+        "invalid_interface": 1,
+        "malformed_turns": 9,
+        "refusals": 0,
+        "success_ci95_exact": [
+          0.002528578544461787,
+          0.4450161170281954
+        ]
+      }
+    }
+  },
+  "EXP-004t_paired": {
+    "n": 3,
+    "outcome_transitions": {
+      "fail\u2192fail": 1,
+      "fail\u2192success": 1,
+      "success\u2192fail": 1
+    },
+    "reasoning_on_malformed_turns": 18
+  }
+}

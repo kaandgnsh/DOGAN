@@ -1,0 +1,168 @@
+% DOGAN paper draft. Only claims marked "supported" in paper/CLAIMS.md appear as results.
+% Every unfinished result is marked \PLACEHOLDER{...} and must be removed before submission.
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref,xcolor}
+\usepackage[numbers]{natbib}
+\newcommand{\PLACEHOLDER}[1]{\textcolor{red}{\textbf{[PLACEHOLDER: #1]}}}
+\newcommand{\claim}[1]{\textsuperscript{\tiny[#1]}}
+
+\title{DOGAN: Beyond Human Baselines --- An Open-Ended Framework for Measuring Machine Intelligence\\[0.3em]
+\large Dynamic Open-ended General Ability Navigator: human-independent machine intelligence evaluation}
+\author{Kaan Do\u{g}an\\Independent Researcher\\ORCID: 0009-0008-6470-1806}
+\date{Draft --- not for circulation}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present DOGAN, a protocol and reference implementation for estimating
+\emph{resource-conditioned capacity frontiers} of AI systems on generated,
+solver-certified interactive environments, without using human performance
+to scale, normalise or cap any measurement. Difficulty is a vector of
+generator parameters whose values are known exactly for every item; capacity
+is the difficulty at which a fitted success curve crosses a declared level.
+We report validity evidence for the instrument itself --- simulation studies of
+the estimator and its intervals, discriminant validity against reference
+agents, negative-control bounds, and a transfer-measurement design --- and a
+first pilot with small open-weight language models.
+\PLACEHOLDER{headline LLM results and the external-validity test (H7) once available.}
+\end{abstract}
+
+\section{Introduction}
+Most evaluations score AI systems against fixed human-written questions or
+against human performance. Results that no human can check line by line can
+still be valid when a trusted verifier checks them, as with formally verified
+and petabyte-scale SAT proofs \citep{hales2017kepler,heule2017schur}, and play
+learned without human data can exceed human-derived systems
+\citep{silver2017alphagozero,silver2018alphazero}. Yet a superhuman rating is
+not general competence: adversarial policies defeat superhuman Go programs
+\citep{wang2023adversarialgo}. Every intelligence score is also relative to
+the task distribution it samples \citep{wolpert1997nfl,leike2015bad}. DOGAN
+therefore declares its task families explicitly and claims nothing beyond
+them.
+
+\paragraph{Contributions (candidates; see Section~\ref{sec:novelty}).}
+(i) Explanatory item modelling for machines: generator-computed, certified
+difficulty in the tradition of cognitive design systems and LLTM
+\citep{embretson1998cds,fischer1973lltm}, calibrated on reference agents rather
+than humans. (ii) A frontier at every holdout level (seed, skin, structure,
+generator). (iii) Budget-conditioned frontiers. (iv) An integrity-first
+validation design with executable acceptance criteria.
+
+\section{Related Work}
+\PLACEHOLDER{condensed from research/RELATED\_WORK.md; ADeLe \citep{zhou2025adele}, ARC-AGI-3 \citep{arc2026agi3}, METR \citep{kwa2025metr}, Hern\'andez-Orallo \citep{hernandez2010anytime}.}
+
+\section{Measurement Framework}\label{sec:framework}
+For a system $S$, a generator family $G$ with declared difficulty features
+$\phi$, a budget $B$ and a holdout level $L$, we model
+\begin{equation}
+\operatorname{logit} P_S(x) = \alpha_{S,B,L} - \beta^\top \phi(d(x)) + u_{\text{struct}}(x),
+\qquad u \sim \mathcal{N}(0,\sigma^2_S),
+\end{equation}
+and report the marginal frontier $t^*_\tau = \sup\{t : P_S(d(t),B) \ge \tau\}$,
+censored to the tested range.
+
+\paragraph{Why not a lower-confidence-bound threshold.}
+Defining capacity as the highest difficulty whose one-sided 95\% lower bound
+exceeds $\tau$ makes capacity grow with the number of test items: a system
+with true success 0.9 is certified at 0.8 with probability 0.12, 0.41, 0.62
+and 0.88 at $n=20,30,50,100$\claim{CL-01}. In simulation the rule's mean
+frontier rises from 0 to 4.56 as $n$ grows from 10 to 100 (truth 5), whereas
+the fitted estimator is unbiased at every $n$\claim{CL-01}.
+
+\paragraph{Intervals.} Items that share hidden structure are not independent.
+With one fresh structure per item, percentile-bootstrap intervals still
+undercover (0.93); profile-likelihood intervals reach 0.947--0.960 at nominal
+0.95\claim{CL-02}.
+
+\paragraph{The amalgamation null.} A structural feature counts as a
+capability demand only if it beats the per-step reliability model
+$P=(1-\varepsilon)^{n}$; this is identifiable when step count and composition
+are sampled orthogonally\claim{CL-03}.
+
+\section{Environment Families}
+\begin{itemize}
+\item \texttt{hrd} --- hidden rule discovery by experiment.
+\item \texttt{isa} --- algorithmic discovery on a generated instruction set;
+difficulty is the certified optimum program length\claim{CL-07}.
+\item \texttt{xfer} --- a hidden state machine that reappears under a new
+surface.
+\end{itemize}
+Negative-control bounds forced design changes: single-target \texttt{isa} and
+five-query \texttt{xfer} were guessable above $10^{-4}$\claim{CL-08}.
+
+\section{Instrument Validity}
+\begin{table}[h]\centering\small
+\begin{tabular}{llll}\toprule
+Family & Reference ladder & Gate (random $<$ strongest, monotone ladder) & Valid range\\\midrule
+\texttt{hrd} & exact meet-in-the-middle, $L=1..6$ & pass at $B=8$ (R5: 19/40 vs 0/40) & $R=1..5$, $B=8$\claim{CL-04}\\
+\texttt{isa} v4 & hypothesis elimination, $p=4,8,16$ & pass at $n=40$ (O5: 10/40 vs 0/40) & $O\le5$\claim{CL-07}\\
+\texttt{xfer} v2 & state merging & pass in both seed batches & five cells, $B=16,32$\claim{CL-19}\\\bottomrule
+\end{tabular}
+\caption{Discriminant validity against reference agents (EXP-006b, EXP-013b, EXP-018/019).}
+\end{table}
+
+\begin{table}[h]\centering\small
+\begin{tabular}{lll}\toprule
+Version & $P_{\text{win}}$ of the random policy & Criterion $\le 10^{-4}$\\\midrule
+\texttt{hrd} v1 & $7.0\times10^{-8}$ (certified) & pass\\
+\texttt{isa} v2 (one target) & up to $3.3\times10^{-4}$ at $O=4$ & fail\\
+\texttt{isa} v3 (two targets) & $\le 6.1\times10^{-8}$ & pass\\
+\texttt{isa} v4 (two targets) & $\le 4.0\times10^{-9}$ on audited items\claim{CL-22} & pass\\
+\texttt{xfer} v1 (5 queries) & $4.1\times10^{-3}$ (certified) & fail\\
+\texttt{xfer} v2 (9 queries) & $5.1\times10^{-5}$ (certified) & pass\\\bottomrule
+\end{tabular}
+\caption{Sampled negative-control bounds (EXP-010 and EXP-032).\claim{CL-08}}
+\end{table}
+
+Key findings: the
+reference ladder is monotone; heterogeneous heuristics have no fixed total
+order\claim{CL-06}; composition depth in \texttt{hrd} does not affect search
+references\claim{CL-05}; the transfer design separates matched from placebo
+experience on the same test instance, with a measurable cost of a wrong
+prior\claim{CL-09}.
+
+The ISA verifier rejected all invalid candidates in the two audits,
+including programs with a counterexample outside the displayed
+examples\claim{CL-16}. With certified optima masked, the same three
+reference configurations retained their observed order. The two upper
+rungs have paired score differences whose intervals touch zero\claim{CL-17}.
+In the held-out H4 reference pilot, the improvement intervals include zero
+against both the aggregate and per-step reliability baselines\claim{CL-18}.
+
+\section{Language-Model Pilot}
+Two small open-weight community fine-tunes, reasoning off, are at the floor
+on \texttt{hrd} and below a ``nothing changes'' heuristic per
+query\claim{CL-10}. Each system scores 0/10 on the evaluated \texttt{isa} v3
+cell with the revised prompt and 1/10 on the evaluated \texttt{xfer} v2 cell.
+The exact 95\% intervals are wide at these sample sizes\claim{CL-20}.
+In-context exposure to the full
+behaviour log of the same machine under other names gives no transfer gain on
+\texttt{xfer} ($-0.45$ queries, 95\% CI $[-1.30, 0.30]$), while the same design
+detects large gains for reference learners\claim{CL-15}.
+\PLACEHOLDER{frontier models via remote providers (requires founder approval).}
+
+\section{Limitations}
+Scores are relative to declared families; generator-level novelty and the
+external-validity test (H7) are not yet available; certifiable difficulty
+ranges are still narrow (\texttt{isa} $O\le5$, $O=6$ certifiable but without a
+reference that reaches it); contamination of generators by
+lookalike training cannot be excluded for closed models.
+The reference audits do not establish stable difficulty orderings for
+\texttt{hrd} composition depth or ISA register count. We report these
+features descriptively on the audited designs\claim{CL-21}.
+
+\section{Ethics and AI-Use Disclosure}
+Claude (Anthropic) assisted with code, analysis and drafting. Codex (OpenAI)
+assisted with release packaging, verification and documentation. The author
+directed the work and retains responsibility for it. \PLACEHOLDER{venue-specific disclosure text, checked at submission time.}
+
+\section*{Reproducibility Statement}
+All numbers are produced by scripts in the repository and registered in
+\texttt{EXPERIMENT\_REGISTRY.md}; \texttt{scripts/reproduce.sh} re-runs every
+deterministic experiment and compares outputs with the committed results.
+
+\bibliographystyle{plainnat}
+\bibliography{../research/references}
+\end{document}

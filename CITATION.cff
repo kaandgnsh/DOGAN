@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use DOGAN, please cite it as below. DOGAN is a research prototype, not a validated standard."
+title: "DOGAN: Beyond Human Baselines — An Open-Ended Framework for Measuring Machine Intelligence"
+abstract: "DOGAN (Dynamic Open-ended General Ability Navigator) is a research prototype for human-independent machine intelligence evaluation: resource-conditioned capacity frontiers on generated, solver-certified environments."
+type: software
+authors:
+  - given-names: Kaan
+    family-names: Doğan
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0008-6470-1806"
+license: Apache-2.0
+version: "0.1.0rc1"
+keywords:
+  - machine intelligence
+  - AI evaluation
+  - benchmark
+  - measurement
+  - generalization

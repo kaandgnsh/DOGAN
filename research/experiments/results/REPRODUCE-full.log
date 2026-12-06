@@ -1,0 +1,51 @@
+== tests, lint, types
+........................................................................ [100%]
+72 passed in 31.29s
+All checks passed!
+Success: no issues found in 30 source files
+== EXP-000
+== EXP-003 / 003b / 005 (reference agents, deterministic)
+(columns added since the committed run, not compared: ['compute_exhausted'])
+   EXP-003.csv: reproduced
+(columns added since the committed run, not compared: ['compute_exhausted'])
+   EXP-003b.csv: reproduced
+   EXP-005.json: reproduced
+== EXP-009 (xfer transfer machinery)
+   EXP-009.csv: reproduced
+== EXP-003-A4, EXP-006 (minutes)
+(columns added since the committed run, not compared: ['compute_exhausted'])
+   EXP-003-A4.csv: reproduced
+   EXP-003-wide.csv: reproduced
+   EXP-006-frontier.json: reproduced
+== EXP-006b, EXP-007, EXP-008 (about 1 h)
+   EXP-003-mitm.csv: reproduced
+   EXP-006b-frontier.json: reproduced
+P=2
+P=3
+P=4
+P=5
+   EXP-007.csv: reproduced
+O=2
+O=3
+O=4
+   EXP-008.csv: reproduced
+   EXP-008-frontier.json: reproduced
+O=2
+O=3
+O=4
+O=5
+   EXP-013.csv: reproduced
+   EXP-013-frontier.json: reproduced
+O=2
+O=3
+O=4
+O=5
+   EXP-013b.csv: reproduced
+   EXP-013b-frontier.json: reproduced
+== EXP-010 acceptance checks
+   EXP-010-acceptance.json: reproduced
+== SIM-001/002/003 (about 1 h)
+   SIM-001.json: reproduced
+   SIM-002.json: reproduced
+   SIM-003.json: reproduced
+OK: all checked outputs reproduced exactly.

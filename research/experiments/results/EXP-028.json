@@ -1,0 +1,45 @@
+{
+  "source_bytes": {
+    "increment": 1832,
+    "assignment": 1828,
+    "shared": 2009
+  },
+  "saving": 0.45109289617486337,
+  "source_bytes_with_external_sampler": {
+    "increment": 882,
+    "assignment": 878,
+    "shared": 1059
+  },
+  "measured_witness_disqualifies": false,
+  "shared_matches_specialized_items": 160,
+  "cells": {
+    "hrd|D1": {
+      "n": 40,
+      "min_image_size": 27,
+      "max_image_size": 27,
+      "matched_wins": 40,
+      "wrong_grammar_wins": 2
+    },
+    "hrd|D2": {
+      "n": 40,
+      "min_image_size": 27,
+      "max_image_size": 27,
+      "matched_wins": 37,
+      "wrong_grammar_wins": 3
+    },
+    "hrd-set|D1": {
+      "n": 40,
+      "min_image_size": 15,
+      "max_image_size": 19,
+      "matched_wins": 33,
+      "wrong_grammar_wins": 11
+    },
+    "hrd-set|D2": {
+      "n": 40,
+      "min_image_size": 15,
+      "max_image_size": 18,
+      "matched_wins": 38,
+      "wrong_grammar_wins": 7
+    }
+  }
+}

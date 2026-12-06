@@ -1,0 +1,5 @@
+{"R1D1": "0/10", "R2D1": "1/10", "R2D2": "1/10"}
+exit 0 qwen3.5-9b-sansursuz:latest
+qwen done (see EXP-004.md); gemma re-run
+{"R1D1": "0/10", "R2D1": "0/10", "R2D2": "1/10"}
+{"R1D1": "1/1", "R2D1": "0/1", "R2D2": "0/1"}

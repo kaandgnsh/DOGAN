@@ -1,0 +1,130 @@
+{
+  "hrd|D|B4": {
+    "fixed": {
+      "A": 4,
+      "V": 3,
+      "R": 3
+    },
+    "cells": [
+      {
+        "level": 1,
+        "n": 60,
+        "wins": 11,
+        "invalid": 0
+      },
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 14,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 18,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "difference": 0.05,
+        "fisher_p_two_sided": 0.6536323493561238,
+        "holm_p": 1.0
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "difference": 0.06666666666666667,
+        "fisher_p_two_sided": 0.5361353454646643,
+        "holm_p": 1.0
+      }
+    ]
+  },
+  "hrd|D|B8": {
+    "fixed": {
+      "A": 4,
+      "V": 3,
+      "R": 3
+    },
+    "cells": [
+      {
+        "level": 1,
+        "n": 60,
+        "wins": 52,
+        "invalid": 0
+      },
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 43,
+        "invalid": 0
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 46,
+        "invalid": 0
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 1,
+        "to": 2,
+        "difference": -0.15,
+        "fisher_p_two_sided": 0.07078891240654134,
+        "holm_p": 0.424733474439248
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "difference": 0.05,
+        "fisher_p_two_sided": 0.6770238277441498,
+        "holm_p": 1.0
+      }
+    ]
+  },
+  "isa|K|B12": {
+    "fixed": {
+      "N": 3,
+      "O": 2
+    },
+    "cells": [
+      {
+        "level": 2,
+        "n": 60,
+        "wins": 26,
+        "invalid": 32
+      },
+      {
+        "level": 3,
+        "n": 60,
+        "wins": 24,
+        "invalid": 34
+      },
+      {
+        "level": 4,
+        "n": 60,
+        "wins": 27,
+        "invalid": 26
+      }
+    ],
+    "adjacent": [
+      {
+        "from": 2,
+        "to": 3,
+        "difference": -0.03333333333333333,
+        "fisher_p_two_sided": 0.8532158692378354,
+        "holm_p": 1.0
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "difference": 0.05,
+        "fisher_p_two_sided": 0.7120772819665238,
+        "holm_p": 1.0
+      }
+    ]
+  }
+}

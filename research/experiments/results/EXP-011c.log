@@ -1,0 +1,2 @@
+{"family": "isa", "model": "ollama:qwen3.5-9b-sansursuz:latest@think=off", "params": {"K": 3, "N": 3, "O": 2}, "budget": 12, "items": 10, "success": 0}
+{"family": "isa", "model": "ollama:gemma4-e4b-sansursuz:latest@think=off", "params": {"K": 3, "N": 3, "O": 2}, "budget": 12, "items": 10, "success": 0}

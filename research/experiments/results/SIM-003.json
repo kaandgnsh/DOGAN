@@ -1,0 +1,80 @@
+{
+ "target_marginal_t": 5.325,
+ "sigma": 0.8,
+ "reps": 300,
+ "boots": 400,
+ "designs": {
+  "n20_per_level": {
+   "bias_of_point_estimate": 0.0329,
+   "sd_of_point_estimate": 0.3005,
+   "percentile": {
+    "coverage": 0.93,
+    "mc_se": 0.013,
+    "mean_width": 1.164
+   },
+   "basic": {
+    "coverage": 0.95,
+    "mc_se": 0.013,
+    "mean_width": 1.164
+   },
+   "delta": {
+    "coverage": 0.957,
+    "mc_se": 0.013,
+    "mean_width": 1.178
+   },
+   "profile": {
+    "coverage": 0.96,
+    "mc_se": 0.013,
+    "mean_width": 1.194
+   }
+  },
+  "n50_per_level": {
+   "bias_of_point_estimate": 0.0416,
+   "sd_of_point_estimate": 0.1893,
+   "percentile": {
+    "coverage": 0.927,
+    "mc_se": 0.013,
+    "mean_width": 0.738
+   },
+   "basic": {
+    "coverage": 0.93,
+    "mc_se": 0.013,
+    "mean_width": 0.738
+   },
+   "delta": {
+    "coverage": 0.933,
+    "mc_se": 0.013,
+    "mean_width": 0.751
+   },
+   "profile": {
+    "coverage": 0.947,
+    "mc_se": 0.013,
+    "mean_width": 0.755
+   }
+  },
+  "n100_per_level": {
+   "bias_of_point_estimate": 0.0316,
+   "sd_of_point_estimate": 0.1403,
+   "percentile": {
+    "coverage": 0.93,
+    "mc_se": 0.013,
+    "mean_width": 0.524
+   },
+   "basic": {
+    "coverage": 0.93,
+    "mc_se": 0.013,
+    "mean_width": 0.524
+   },
+   "delta": {
+    "coverage": 0.937,
+    "mc_se": 0.013,
+    "mean_width": 0.534
+   },
+   "profile": {
+    "coverage": 0.947,
+    "mc_se": 0.013,
+    "mean_width": 0.535
+   }
+  }
+ }
+}
