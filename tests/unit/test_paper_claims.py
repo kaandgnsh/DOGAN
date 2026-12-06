@@ -40,3 +40,9 @@ def test_readme_pilot_findings_link_to_registered_experiments():
                 ids = re.findall(r"\bEXP-\d+[a-z]*\b", label)
                 assert ids and set(ids) <= registered, f"{filename}: unknown experiment {label}"
                 assert (ROOT / path).is_file(), f"{filename}: missing evidence file {path}"
+
+
+def test_paper_has_no_placeholders():
+    tex = (ROOT / "paper" / "main.tex").read_text()
+    body = tex.split(r"\begin{document}", 1)[1]
+    assert r"\PLACEHOLDER{" not in body, "paper still contains placeholders"

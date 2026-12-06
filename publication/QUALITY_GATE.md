@@ -40,11 +40,11 @@ resources).
 |---|---|---|---|
 | P2.1 | P1 passed | Local Research Preview candidate meets the P1 readiness checks | met |
 | P2.2 | Within-system hypothesis tests run and reported whatever their outcome: H2, H3, H4 (incl. the amalgamation null), H6, H9 | M11 report | open |
-| P2.3 | Paper draft where every empirical claim has a claim ID → registry entry | `paper/CLAIMS.md` | open |
+| P2.3 | Paper draft where every empirical claim has a claim ID → registry entry | `paper/CLAIMS.md`, `tests/unit/test_paper_claims.py` (claims must be supported and registered; no placeholders remain) | met (2026-12-06) |
 | P2.4 | Related work covers ADeLe, ARC-AGI-3, METR, Embretson/LLTM as prior art, at full-text depth | PRIOR_ART_MATRIX | met (hernandez2010anytime read in full text, 2026-11-29) |
-| P2.5 | AI-use disclosure written per arXiv's current policy (verified at submission time) | paper | open |
+| P2.5 | AI-use disclosure written per arXiv's current policy (verified at submission time) | paper §8 (significant AI use reported, AI not an author, author responsibility; arXiv policy checked 2026-12-06) | text met; the founder must read the full paper before submission so the responsibility statement is true |
 | P2.6 | arXiv endorsement arranged if needed, and category chosen from content | outreach notes | open |
-| P2.7 | Public dev set on HF contains **no** private-split material; dataset card states limitations | HF card draft | open |
+| P2.7 | Public dev set on HF contains **no** private-split material; dataset card states limitations | `scripts/export_hf_dev.py`, `publication/huggingface/README.md`, `tests/unit/test_export_hf_dev.py` (AD-025) | met for the export; upload pending |
 
 ## Tier P3 — OpenReview submission and institutional outreach
 

@@ -4,13 +4,14 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,booktabs,hyperref,xcolor}
 \usepackage[numbers]{natbib}
+\hypersetup{colorlinks=true,allcolors=blue!50!black}
 \newcommand{\PLACEHOLDER}[1]{\textcolor{red}{\textbf{[PLACEHOLDER: #1]}}}
 \newcommand{\claim}[1]{\textsuperscript{\tiny[#1]}}
 
 \title{DOGAN: Beyond Human Baselines --- An Open-Ended Framework for Measuring Machine Intelligence\\[0.3em]
 \large Dynamic Open-ended General Ability Navigator: human-independent machine intelligence evaluation}
 \author{Kaan Do\u{g}an\\Independent Researcher\\ORCID: 0009-0008-6470-1806}
-\date{Draft --- not for circulation}
+\date{v0.1.0 Research Preview --- December 2026}
 
 \begin{document}
 \maketitle
@@ -26,7 +27,9 @@ We report validity evidence for the instrument itself --- simulation studies of
 the estimator and its intervals, discriminant validity against reference
 agents, negative-control bounds, and a transfer-measurement design --- and a
 first pilot with small open-weight language models.
-\PLACEHOLDER{headline LLM results and the external-validity test (H7) once available.}
+Two small open-weight language models score at or near zero on all three
+families. Larger systems and the external-validity test, which needs at least
+20 systems, are left to future work.
 \end{abstract}
 
 \section{Introduction}
@@ -42,7 +45,7 @@ the task distribution it samples \citep{wolpert1997nfl,leike2015bad}. DOGAN
 therefore declares its task families explicitly and claims nothing beyond
 them.
 
-\paragraph{Contributions (candidates; see Section~\ref{sec:novelty}).}
+\paragraph{Contributions (candidates; see Section~\ref{sec:related}).}
 (i) Explanatory item modelling for machines: generator-computed, certified
 difficulty in the tradition of cognitive design systems and LLTM
 \citep{embretson1998cds,fischer1973lltm}, calibrated on reference agents rather
@@ -50,8 +53,45 @@ than humans. (ii) A frontier at every holdout level (seed, skin, structure,
 generator). (iii) Budget-conditioned frontiers. (iv) An integrity-first
 validation design with executable acceptance criteria.
 
-\section{Related Work}
-\PLACEHOLDER{condensed from research/RELATED\_WORK.md; ADeLe \citep{zhou2025adele}, ARC-AGI-3 \citep{arc2026agi3}, METR \citep{kwa2025metr}, Hern\'andez-Orallo \citep{hernandez2010anytime}.}
+\section{Related Work}\label{sec:related}
+\paragraph{Formal and human-free tests.} Universal intelligence is an agent's
+expected performance over all computable environments weighted by their
+Kolmogorov complexity \citep{legg2007universal}. It is incomputable and
+depends on the choice of reference machine \citep{leike2015bad}; finite
+variants inherit bias and No-Free-Lunch results
+\citep{hibbard2009bias,wolpert1997nfl}. Hern\'andez-Orallo's C-test and the
+anytime intelligence test with Dowe already proposed generated environments of
+adaptive complexity without human judges
+\citep{hernandez2000beyond,hernandez2010anytime}, within a broader programme
+for ability-oriented evaluation \citep{hernandez2017measure}. DOGAN belongs to
+this tradition. Its intended additions are solver-certified instances,
+resource conditioning and an empirical validity programme for current
+language-model agents.
+
+\paragraph{Novelty, frontiers and profiles.} Chollet defines intelligence as
+skill-acquisition efficiency relative to priors and experience
+\citep{chollet2019measure}. ARC-AGI-3 moves to interactive environments
+without instructions and scores action efficiency against human baselines
+\citep{arc2026agi3}. METR measures the human-time length of tasks that agents
+complete with 50\% reliability \citep{kwa2025metr}. ADeLe annotates instance
+demands on 18 rubric scales and predicts instance-level success
+\citep{zhou2025adele}. DOGAN's frontier has the same mathematical form as
+METR's horizon and as IRT thresholds \citep{martinez2019irt}; its difficulty
+axis is structural and certified instead of human-timed or rubric-rated.
+Whether that axis predicts success better than rubric demands is an open
+empirical question (H7).
+
+\paragraph{Generated benchmarks and measurement quality.} Procedural
+generation for generalisation was established in reinforcement learning
+\citep{cobbe2019procgen,kirk2021zsg}. For language models, dynamic benchmarks
+control complexity \citep{zhu2023dyval} or provide generators with verifiers
+\citep{stojanovski2025rg}, and controlled complexity sweeps reveal sharp
+failure points \citep{dziri2023faith}. Fresh-instance benchmarks mitigate
+contamination \citep{white2024livebench,zhang2024gsm1k}. Construct-validity
+theory has been applied to AI benchmarks
+\citep{raji2021everything,bean2025constructs}, and statistical practice for
+evaluations stresses clustered errors and the failure of normal-approximation
+intervals at small $n$ \citep{miller2024errorbars,bowyer2025clt}.
 
 \section{Measurement Framework}\label{sec:framework}
 For a system $S$, a generator family $G$ with declared difficulty features
@@ -94,7 +134,7 @@ five-query \texttt{xfer} were guessable above $10^{-4}$\claim{CL-08}.
 
 \section{Instrument Validity}
 \begin{table}[h]\centering\small
-\begin{tabular}{llll}\toprule
+\begin{tabular}{lp{3.4cm}p{4.6cm}l}\toprule
 Family & Reference ladder & Gate (random $<$ strongest, monotone ladder) & Valid range\\\midrule
 \texttt{hrd} & exact meet-in-the-middle, $L=1..6$ & pass at $B=8$ (R5: 19/40 vs 0/40) & $R=1..5$, $B=8$\claim{CL-04}\\
 \texttt{isa} v4 & hypothesis elimination, $p=4,8,16$ & pass at $n=40$ (O5: 10/40 vs 0/40) & $O\le5$\claim{CL-07}\\
@@ -141,7 +181,8 @@ In-context exposure to the full
 behaviour log of the same machine under other names gives no transfer gain on
 \texttt{xfer} ($-0.45$ queries, 95\% CI $[-1.30, 0.30]$), while the same design
 detects large gains for reference learners\claim{CL-15}.
-\PLACEHOLDER{frontier models via remote providers (requires founder approval).}
+Larger and frontier models were not evaluated in this version, so the pilot
+says nothing about strong systems.
 
 \section{Limitations}
 Scores are relative to declared families; generator-level novelty and the
@@ -154,14 +195,19 @@ The reference audits do not establish stable difficulty orderings for
 features descriptively on the audited designs\claim{CL-21}.
 
 \section{Ethics and AI-Use Disclosure}
-Claude (Anthropic) assisted with code, analysis and drafting. Codex (OpenAI)
-assisted with release packaging, verification and documentation. The author
-directed the work and retains responsibility for it. \PLACEHOLDER{venue-specific disclosure text, checked at submission time.}
+Generative AI tools were used substantially in this work. Claude (Anthropic)
+assisted with code, statistical analysis and drafting of text. Codex (OpenAI)
+assisted with release packaging, verification and documentation. AI tools are
+not authors. The author directed the research, reviewed the text, code and
+references, and takes full responsibility for the content. Every reference
+was checked against its source with \texttt{scripts/verify\_sources.py}.
 
 \section*{Reproducibility Statement}
 All numbers are produced by scripts in the repository and registered in
 \texttt{EXPERIMENT\_REGISTRY.md}; \texttt{scripts/reproduce.sh} re-runs every
 deterministic experiment and compares outputs with the committed results.
+Code and data: \url{https://github.com/kaandgnsh/DOGAN}; archived release:
+\href{https://doi.org/10.5281/zenodo.24905054}{doi:10.5281/zenodo.24905054}.
 
 \bibliographystyle{plainnat}
 \bibliography{../research/references}

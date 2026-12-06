@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Complete the paper draft for arXiv: related work, scoped abstract and
+  pilot statements, AI-use disclosure, code and DOI links, and a test that
+  fails while placeholders remain.
 - Add an offline Hugging Face export of the public development split with
   verified reference answers, a contamination canary, and a dataset card.
 - Record the Zenodo DOIs of the v0.1.0 Research Preview (concept
