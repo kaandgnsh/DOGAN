@@ -9,6 +9,15 @@ authors:
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0008-6470-1806"
 license: Apache-2.0
+doi: "10.5281/zenodo.24905054"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24905054"
+    description: "Concept DOI: all versions of DOGAN"
+  - type: doi
+    value: "10.5281/zenodo.24905055"
+    description: "Version DOI: v0.1.0 Research Preview"
+repository-code: "https://github.com/kaandgnsh/DOGAN"
 version: "0.1.0rc1"
 keywords:
   - machine intelligence

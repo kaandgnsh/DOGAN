@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Record the Zenodo DOIs of the v0.1.0 Research Preview (concept
+  10.5281/zenodo.24905054, version 10.5281/zenodo.24905055) in CITATION.cff
+  and the READMEs.
+
 ## [0.1.0rc1] — Research Preview
 
 - Publish the scoped reference results for HRD rule count, ISA certified

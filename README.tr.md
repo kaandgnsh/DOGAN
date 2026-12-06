@@ -7,9 +7,11 @@
 Akademik başlık: **DOGAN: Beyond Human Baselines — An Open-Ended Framework
 for Measuring Machine Intelligence**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24905054.svg)](https://doi.org/10.5281/zenodo.24905054)
+
 [English](README.md)
 
-> **Durum: araştırma prototipi (v0.1 öncesi).** Komut satırı aracı bu
+> **Durum: araştırma prototipi, v0.1.0 Research Preview.** Komut satırı aracı bu
 > depodan çalıştırılabilir. Referans ajan deneyleri ve model pilotları deney
 > kayıtlarında yer alıyor. DOGAN deneysel bir ölçüm aracı.
 

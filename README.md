@@ -6,9 +6,12 @@
 Academic title: **DOGAN: Beyond Human Baselines — An Open-Ended Framework for
 Measuring Machine Intelligence**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24905054.svg)](https://doi.org/10.5281/zenodo.24905054)
+
 [Türkçe](README.tr.md)
 
-> **Status: research prototype (pre-v0.1).** The CLI runs from this checkout.
+> **Status: research prototype, v0.1.0 Research Preview.** The CLI runs from
+> this checkout.
 > Reference-agent experiments and model pilots are recorded in the experiment
 > registry. DOGAN remains an experimental measurement instrument.
 
