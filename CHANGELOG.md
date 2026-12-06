@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add an offline Hugging Face export of the public development split with
+  verified reference answers, a contamination canary, and a dataset card.
 - Record the Zenodo DOIs of the v0.1.0 Research Preview (concept
   10.5281/zenodo.24905054, version 10.5281/zenodo.24905055) in CITATION.cff
   and the READMEs.
